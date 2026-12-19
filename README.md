@@ -42,12 +42,9 @@ I’m **Ashish Dubey**, an MCA student specialising in **Artificial Intelligence
 
 <div align="center">
 
-<a href="https://github.com/codeash007/Chat-Bot"><img src="https://img.shields.io/badge/💬_Chat_Bot-18122B?style=for-the-badge&labelColor=FF79C6&color=18122B" alt="Chat Bot" /></a>
-<a href="https://github.com/codeash007/Ai_powered-fitness"><img src="https://img.shields.io/badge/⚡_AI_Fitness-18122B?style=for-the-badge&labelColor=8B5CF6&color=18122B" alt="AI Powered Fitness" /></a>
-<a href="https://github.com/codeash007/Virtual--Voice-Assistant"><img src="https://img.shields.io/badge/🎙️_Voice_Assistant-18122B?style=for-the-badge&labelColor=00C2FF&color=18122B" alt="Virtual Voice Assistant" /></a>
-<a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://img.shields.io/badge/⚔️_90_Days_Java_DSA-18122B?style=for-the-badge&labelColor=F97316&color=18122B" alt="90 Days Java DSA" /></a>
-<a href="https://github.com/codeash007/snack.github"><img src="https://img.shields.io/badge/🐍_Snack_Game-18122B?style=for-the-badge&labelColor=55D6FF&color=18122B" alt="Snack Game" /></a>
-<a href="https://github.com/codeash007/codeash007"><img src="https://img.shields.io/badge/✨_This_Profile-18122B?style=for-the-badge&labelColor=4ADE80&color=18122B" alt="Profile repository" /></a>
+<img src="./assets/project-carousel-3d.svg" width="100%" alt="Animated 3D-style carousel of Ashish's projects" />
+
+<sub>Animated 3D-style project cards • click any card to open the project</sub>
 
 </div>
 
