@@ -7,7 +7,7 @@
 
 ## 👋 About Me
 
-<img src="./assets/achievements-ashish.svg" width="100%" alt="Ashish Dubey achievement panel" />
+<img src="./assets/about-card-ashish.svg" width="100%" alt="Ashish Dubey achievement panel" />
 
 <br/><br/>
 
