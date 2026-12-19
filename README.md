@@ -46,6 +46,18 @@ Hey there! I’m **Ashish Dubey**, an MCA student specialising in **Artificial I
 
 ---
 
+## 🧩 My Automation Skill Tree
+
+<div align="center">
+
+<img src="./assets/n8n-automation-flow.svg" alt="Anime-inspired n8n automation flow: trigger, n8n workflow, AI core and delivery" width="900" />
+
+</div>
+
+> My automation path: **Trigger → n8n Workflow → AI Core → Deliver**
+
+---
+
 ## 🎴 Anime-Inspired Projects
 
 <div align="center">
