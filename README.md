@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Original anime-inspired hero scene -->
-<img src="./assets/hero-ashish.svg" width="100%" alt="Ashish Dubey anime-inspired coding profile hero" />
+<img src="./assets/hero-chalkboard-ashish.svg" width="100%" alt="Ashish Dubey anime-inspired coding profile hero" />
 
 <br/><br/>
 
