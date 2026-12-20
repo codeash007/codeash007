@@ -2,20 +2,21 @@
 
 # 👋 Hi, I'm Ashish Dubey
 
-### 🚀 Aspiring Software Engineer • MCA (AI & ML) • Full-Stack Developer
+### 🚀 Aspiring Software Engineer · MCA (AI & ML) · Full-Stack Developer
 
-**Java • DSA • Web Development • Artificial Intelligence • n8n Automation**
+📺 AI & Automation · 💻 Java + DSA · 🌐 Web Development · ⚙️ n8n Workflows · 🤖 Always learning
 
-<a href="https://ashish-nasirulla.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF&labelColor=161b22" alt="Portfolio" /></a>
-<a href="mailto:ashishdubey76488@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22" alt="Email" /></a>
-<a href="https://www.instagram.com/codeash._/"><img src="https://img.shields.io/badge/Instagram-Follow-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=161b22" alt="Instagram" /></a>
-<a href="https://t.me/codeash1430"><img src="https://img.shields.io/badge/Telegram-Connect-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4&labelColor=161b22" alt="Telegram" /></a>
+<a href="https://ashish-nasirulla.netlify.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Portfolio-1F222E?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:ashishdubey76488@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/-Email-1F222E?style=for-the-badge&logo=mail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/codeash._/"><img src="https://custom-icon-badges.demolab.com/badge/-Instagram-1F222E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/codeash1430"><img src="https://custom-icon-badges.demolab.com/badge/-Telegram-1F222E?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://youtube.com/@ash_o_o"><img src="https://custom-icon-badges.demolab.com/badge/-YouTube-1F222E?style=for-the-badge&logo=video&logoColor=white" alt="YouTube" /></a>
 
 <br /><br />
 
-<img src="https://img.shields.io/github/followers/codeash007?label=Followers&style=for-the-badge&color=58A6FF&labelColor=161b22" alt="Followers" />
-<img src="https://img.shields.io/github/stars/codeash007?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&color=8957E5&labelColor=161b22" alt="Total stars" />
-<img src="https://komarev.com/ghpvc/?username=codeash007&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161b22" alt="Profile views" />
+<a href="https://github.com/codeash007?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/codeash007?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" alt="Followers" /></a>
+<a href="https://github.com/codeash007?tab=repositories"><img src="https://custom-icon-badges.demolab.com/github/stars/codeash007?color=55960c&style=for-the-badge&labelColor=488207&logo=star" alt="Stars" /></a>
+<a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=1F222E&label=PROFILE+VIEWS" alt="Profile views" /></a>
 
 </div>
 
@@ -36,12 +37,12 @@
 
 I’m **Ashish Dubey**, an MCA (Hons.) student specialising in **Artificial Intelligence and Machine Learning** at Lovely Professional University.
 
-I enjoy building practical applications, improving my problem-solving skills and exploring automation that makes everyday work simpler.
+I build practical applications, practise problem-solving with Java and DSA, and explore AI-powered automation.
 
-- 💻 Practising Java and Data Structures & Algorithms
-- 🌐 Building web development projects
-- 🤖 Exploring AI, ML and AI agents
-- ⚙️ Learning n8n workflow automation
+- 💻 Java and Data Structures & Algorithms
+- 🌐 Web development and practical projects
+- 🤖 Artificial Intelligence, ML and AI agents
+- ⚙️ n8n workflows, APIs and automation
 - 🎯 Working towards becoming a professional software engineer
 
 </td>
@@ -52,61 +53,53 @@ I enjoy building practical applications, improving my problem-solving skills and
 
 ## 📘 My Top Projects
 
-| Project | What it is | Tech / Focus |
-|---|---|---|
-| [💬 Chat Bot](https://github.com/codeash007/Chat-Bot) | Web-based chatbot application | HTML, CSS, JavaScript |
-| [⚡ AI Powered Fitness](https://github.com/codeash007/Ai_powered-fitness) | Fitness-focused intelligent application | AI, Web Development |
-| [🎙️ Virtual Voice Assistant](https://github.com/codeash007/Virtual--Voice-Assistant) | Interactive voice assistant experiment | Voice, Automation |
-| [⚔️ 90 Days Java DSA](https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-) | Structured coding and problem-solving journey | Java, DSA |
-| [🐍 Snack Game](https://github.com/codeash007/snack.github) | Browser-based game project | HTML, CSS, JavaScript |
-| [🤖 Chat Bot Profile](https://github.com/codeash007/codeash007) | This profile README and visual system | Markdown, SVG, GitHub |
-
-[**View all repositories →**](https://github.com/codeash007?tab=repositories)
+<a href="https://github.com/codeash007/Chat-Bot"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Chat-Bot&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Chat Bot" /></a>
+<a href="https://github.com/codeash007/Ai_powered-fitness"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Ai_powered-fitness&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="AI Powered Fitness" /></a>
+<a href="https://github.com/codeash007/Virtual--Voice-Assistant"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Virtual--Voice-Assistant&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Virtual Voice Assistant" /></a>
+<a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=90-Days-Code-Journey-with-Java-Dsa-&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Java DSA Challenge" /></a>
+<a href="https://github.com/codeash007/snack.github"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=snack.github&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Snack Game" /></a>
+<a href="https://github.com/codeash007?tab=repositories"><img src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repositories-1F222E?style=for-the-badge&logo=repo&logoColor=white" alt="All repositories" /></a>
 
 ---
 
 ## 🛠️ My Favorite Tools
 
-### 👨‍💻 Languages and Markup
+### 👨‍💻 Programming and Markup Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js" alt="Java Python HTML CSS JavaScript" />
-</p>
+<a href="https://github.com/codeash007?tab=repositories&q=&language=java"><img src="https://custom-icon-badges.demolab.com/badge/Java-007396.svg?logo=java&logoColor=white" alt="Java" /></a>
+<img src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/HTML-E34F26.svg?logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black" alt="JavaScript" />
 
-### ⚛️ Frameworks and Development
+### ⚛️ Frameworks and Libraries
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,mysql" alt="React and MySQL" />
-</p>
+<img src="https://img.shields.io/badge/React-20232a.svg?logo=react&logoColor=%2361DAFB" alt="React" />
+<img src="https://img.shields.io/badge/MySQL-00f.svg?logo=mysql&logoColor=white" alt="MySQL" />
 
-### ⚙️ Automation, AI and Workflow Tools
+### ⚙️ AI, Automation and Development
 
-<p>
-<img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/AI%20%26%20ML-Exploring-8B5CF6?style=for-the-badge" alt="AI and ML" />
-<img src="https://img.shields.io/badge/DSA-Problem%20Solving-238636?style=for-the-badge" alt="DSA" />
-</p>
-
-### 💻 Software and Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git GitHub VS Code Linux" />
-</p>
+<img src="https://custom-icon-badges.demolab.com/badge/n8n-EA4B71.svg?logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://custom-icon-badges.demolab.com/badge/AI%20%26%20ML-8B5CF6.svg?logo=ai" alt="AI and ML" />
+<img src="https://custom-icon-badges.demolab.com/badge/DSA-238636.svg?logo=code" alt="DSA" />
+<img src="https://img.shields.io/badge/Git-F05033.svg?logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white" alt="VS Code" />
 
 ---
 
 ## 📊 Stats and Activity
 
+### 🔥 Streak Stats
+
 <div align="center">
 
-### 🔥 GitHub Streak
-
-<img src="https://streak-stats.demolab.com/?user=codeash007&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=codeash007&theme=react&hide_border=true" alt="GitHub streak" />
 
 <br /><br />
 
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=codeash007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=codeash007&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=codeash007&show_icons=true&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&count_private=true" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=codeash007&layout=compact&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true" alt="Top languages" />
 
 </div>
 
@@ -126,11 +119,10 @@ I enjoy building practical applications, improving my problem-solving skills and
 
 ## 🌱 Currently Learning
 
-- Java problem solving and advanced DSA
-- AI agents and practical machine learning
-- Full-stack web development
-- n8n workflows, APIs and automation
-- Better software design and clean code
+<a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://custom-icon-badges.demolab.com/badge/-Java%20%26%20DSA%20Quest-1F222E?style=for-the-badge&logo=code&logoColor=white" alt="Java and DSA" /></a>
+<a href="https://github.com/codeash007/Ai_powered-fitness"><img src="https://custom-icon-badges.demolab.com/badge/-AI%20%26%20ML%20Exploration-1F222E?style=for-the-badge&logo=rocket&logoColor=white" alt="AI and ML" /></a>
+<a href="https://github.com/codeash007/Chat-Bot"><img src="https://custom-icon-badges.demolab.com/badge/-Web%20Development-1F222E?style=for-the-badge&logo=browser&logoColor=white" alt="Web development" /></a>
+<a href="https://github.com/codeash007/Virtual--Voice-Assistant"><img src="https://custom-icon-badges.demolab.com/badge/-Automation%20%26%20AI%20Agents-1F222E?style=for-the-badge&logo=workflow&logoColor=white" alt="Automation" /></a>
 
 ---
 
@@ -140,8 +132,6 @@ I enjoy building practical applications, improving my problem-solving skills and
 
 <img src="https://raw.githubusercontent.com/codeash007/codeash007/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
 
-<sub>Built from my real GitHub contribution activity.</sub>
-
 </div>
 
 ---
@@ -150,13 +140,12 @@ I enjoy building practical applications, improving my problem-solving skills and
 
 <div align="center">
 
-<a href="https://ashish-nasirulla.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-4ADE80?style=for-the-badge&logo=googlechrome&logoColor=0A0A0F" alt="Portfolio" /></a>
-<a href="https://www.instagram.com/codeash._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/codeash1430"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:ashishdubey76488@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://ashish-nasirulla.netlify.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Portfolio-1F222E?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:ashishdubey76488@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/-Email-1F222E?style=for-the-badge&logo=mail&logoColor=white" alt="Email" /></a>
+<a href="https://t.me/codeash1430"><img src="https://custom-icon-badges.demolab.com/badge/-Telegram-1F222E?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 <br /><br />
 
-**Learning every day • Building consistently • Growing as an engineer**
+**Learning every day · Building consistently · Growing as an engineer**
 
 </div>
