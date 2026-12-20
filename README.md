@@ -7,22 +7,41 @@
 
 ## 👋 About Me
 
-<img src="./assets/about-card-ashish.svg" width="100%" alt="Ashish Dubey achievement panel" />
+<table>
+<tr>
+<td width="43%" valign="top" align="center">
 
-<br/><br/>
+<a href="./assets/about-ashish.mp4"><img src="./assets/about-ashish.gif" width="100%" alt="Animated video of Ashish Kumar Dubey in a cinematic developer intro" /></a>
 
-I’m **Ashish Dubey**, an MCA student specialising in **Artificial Intelligence and Machine Learning**. I build practical software, practise Java and DSA, and explore AI-powered automation.
+<sub>▶ Click the animation to open the full MP4 video</sub>
 
-</div>
+</td>
+<td width="57%" valign="top">
+
+### Ashish Dubey
+
+**Aspiring Software Engineer • AI/ML Explorer**
+
+I build practical software and level up with **Java, DSA, web development and AI**.
 
 - 🎓 MCA (Hons.) — Artificial Intelligence and Machine Learning
-- ⚔️ Training Java and Data Structures & Algorithms
-- 🌐 Building web development projects
-- 🤖 Exploring AI, machine learning and AI agents
-- ⚙️ Learning workflow automation with **n8n**
-- 🌠 Learning every day, building consistently, levelling up
+- ⚔️ Java and Data Structures & Algorithms
+- 🤖 AI, Machine Learning and AI Agents
+- 🌐 Full-stack web development
+- ⚙️ n8n workflows and automation
 
-<br/>
+| Quest | Status |
+|---|---|
+| Java + DSA | Training |
+| AI + ML | Exploring |
+| Web Apps | Building |
+| n8n Workflows | Automating |
+
+</td>
+</tr>
+</table>
+
+> **Video:** [Open Ashish's animated developer intro](./assets/about-ashish.mp4)
 
 ## 🧠 My Skill Tree
 
