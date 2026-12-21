@@ -15,12 +15,14 @@
 <br /><br />
 
 <a href="https://github.com/codeash007?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/codeash007?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" alt="Followers" /></a>
-<a href="https://github.com/codeash007?tab=repositories"><img src="https://custom-icon-badges.demolab.com/github/stars/codeash007?color=55960c&style=for-the-badge&labelColor=488207&logo=star" alt="Stars" /></a>
+<a href="https://github.com/codeash007?tab=repositories"><img src="https://custom-icon-badges.demolab.com/badge/-Repositories-1F222E?style=for-the-badge&logo=repo&logoColor=white" alt="Browse repositories" /></a>
 <a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=1F222E&label=PROFILE+VIEWS" alt="Profile views" /></a>
 
 </div>
 
 ---
+
+This is my GitHub profile repository: a visual home for my projects, learning journey, profile media, and developer links. For the complete project list, visit [all repositories](https://github.com/codeash007?tab=repositories).
 
 ## 🎬 About Me
 
