@@ -43,6 +43,17 @@
   <a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=fb8c00&label=Views" alt="GitHub profile views" /></a>
 </p>
 
+### Recruiter snapshot
+
+The projects below are the main portfolio entry points. Each repository README contains the current implementation scope and setup notes.
+
+| Project | Focus | Repository |
+| --- | --- | --- |
+| CampusConnect | React, Express, tRPC, Drizzle and moderated campus-community flows | [Open repository](https://github.com/codeash007/CampusConnect) |
+| NeuroLingua AI | React/Vite client with a transparent local NLU baseline | [Open repository](https://github.com/codeash007/neurolingua-ai) |
+| VibeNest | Node/Express social platform with SQLite persistence | [Open repository](https://github.com/codeash007/vibenest-social-platform) |
+| AI Disease Prediction | Educational Streamlit and scikit-learn prototype | [Open repository](https://github.com/codeash007/AI-Based-Disease-Prediction-System) |
+
 #### Projects
 
 <p align="center">
@@ -53,7 +64,7 @@
   <tr>
     <td width="33%" valign="top">
       <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse.png" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
-      <p align="center"><a href="https://github.com/codeash007/-FormaPulse"><img src="./assets/formapulse-title.svg" width="100%" alt="FormaPulse 3D-style project title" /></a></p>
+      <p align="center"><a href="https://github.com/codeash007/FormaPulse"><img src="./assets/formapulse-title.svg" width="100%" alt="FormaPulse 3D-style project title" /></a></p>
       <a href="https://3-d-animated-ml.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FormaPulse live demo" /></a>
     </td>
     <td width="33%" valign="top">
