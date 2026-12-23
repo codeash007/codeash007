@@ -43,44 +43,42 @@
 #### Projects
 
 <p align="center">
-  <img src="./assets/projects-shuffle.svg" width="100%" alt="Animated latest builds shuffle banner" />
+  <img src="./assets/projects-shuffle.svg" width="88%" alt="Animated latest builds shuffle banner" />
 </p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://3-d-animated-ml.vercel.app/"><img src="https://github.com/codeash007/-FormaPulse/raw/refs/heads/main/docs/assets/formapulse-start-screen.webp" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/-FormaPulse">FormaPulse</a></h4>
-      <sub>Interactive 3D particle laboratory with browser hand tracking and gesture-driven exploration.<br><b>Three.js · WebGL · MediaPipe · Web Audio API</b><br><a href="https://3-d-animated-ml.vercel.app/">Live demo</a></sub>
+      <sub>3D + hand-tracking lab.<br><b>Three.js · MediaPipe</b><br><a href="https://3-d-animated-ml.vercel.app/">Live demo</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/codeash007/CampusConnect"><img src="https://opengraph.githubassets.com/1/codeash007/CampusConnect" width="100%" alt="CampusConnect clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/CampusConnect">CampusConnect</a></h4>
-      <sub>Backend-connected verified campus community MVP.<br><b>TypeScript · Full-stack development</b></sub>
+      <sub>Campus community MVP.<br><b>TypeScript · Full-stack</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/codeash007/neurolingua-ai"><img src="https://opengraph.githubassets.com/1/codeash007/neurolingua-ai" width="100%" alt="NeuroLingua AI clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/neurolingua-ai">NeuroLingua AI</a></h4>
-      <sub>Transparent natural language understanding workspace by Ashish Dubey.<br><b>JavaScript · AI/ML foundations</b></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="https://opengraph.githubassets.com/1/codeash007/vibenest-social-platform" width="100%" alt="VibeNest social platform clickable project thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/vibenest-social-platform">VibeNest Social Platform</a></h4>
-      <sub>A social-platform project focused on expressive web interaction and community experiences.<br><b>JavaScript · Web development</b></sub>
+      <sub>Transparent language workspace.<br><b>JavaScript · AI/ML</b></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="https://opengraph.githubassets.com/1/codeash007/vibenest-social-platform" width="100%" alt="VibeNest social platform clickable project thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/vibenest-social-platform">VibeNest Social Platform</a></h4>
+      <sub>Social platform experience.<br><b>JavaScript · Web</b></sub>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="https://opengraph.githubassets.com/1/codeash007/AI-Based-Disease-Prediction-System" width="100%" alt="AI disease prediction project clickable thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System">AI Disease Prediction System</a></h4>
-      <sub>Machine-learning project exploring data-driven disease prediction workflows.<br><b>Jupyter Notebook · AI/ML</b></sub>
+      <sub>Data-driven prediction project.<br><b>Jupyter · AI/ML</b></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://opengraph.githubassets.com/1/codeash007/90-Days-Code-Journey-with-Java-Dsa-" width="100%" alt="Java and DSA journey clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-">Java &amp; DSA Journey</a></h4>
-      <sub>Ongoing problem-solving practice in Java, data structures and algorithms.<br><b>Java · Problem solving · Learning</b></sub>
+      <sub>Problem-solving practice.<br><b>Java · DSA</b></sub>
     </td>
   </tr>
 </table>
