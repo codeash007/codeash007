@@ -56,8 +56,11 @@
   <tr>
     <td width="33%" valign="top">
       <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse.png" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/-FormaPulse">FormaPulse</a></h4>
-      <sub>3D + hand-tracking lab.<br><b>Three.js · MediaPipe</b><br><a href="https://3-d-animated-ml.vercel.app/">Live demo</a></sub>
+      <p align="center"><a href="https://github.com/codeash007/-FormaPulse"><img src="./assets/formapulse-title.svg" width="100%" alt="FormaPulse 3D-style project title" /></a></p>
+      <sub>3D + hand-tracking lab.</sub><br>
+      <a href="https://github.com/codeash007/-FormaPulse"><img src="https://img.shields.io/badge/Three.js-3D-111827?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js 3D badge" /></a>
+      <a href="https://github.com/codeash007/-FormaPulse"><img src="https://img.shields.io/badge/MediaPipe-Vision-0ea5e9?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe vision badge" /></a><br>
+      <a href="https://3-d-animated-ml.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FormaPulse live demo" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/CampusConnect"><img src="./assets/project-campusconnect.png" width="100%" alt="CampusConnect clickable project thumbnail" /></a>
