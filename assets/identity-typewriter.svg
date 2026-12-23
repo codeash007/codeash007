@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="82" viewBox="0 0 1400 82" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="92" viewBox="0 0 1600 92" role="img" aria-labelledby="title desc">
   <title id="title">Ashish Dubey profile identity</title>
   <desc id="desc">Animated blue typewriter line: Ashish Dubey, MCA AI and ML, Java and DSA, web development, and AI automation.</desc>
   <defs>
     <linearGradient id="blue" x1="0" x2="1"><stop stop-color="#38bdf8"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
     <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="typing"><rect x="38" y="0" width="0" height="82"><animate attributeName="width" values="0;1305;1305;0" keyTimes="0;.52;.78;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="typing"><rect x="38" y="0" width="0" height="92"><animate attributeName="width" values="0;1500;1500;0" keyTimes="0;.52;.78;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
     <style>@keyframes blink{0%,48%{opacity:1}49%,100%{opacity:0}}.cursor{animation:blink .8s steps(1) infinite}@media(prefers-reduced-motion:reduce){.cursor{animation:none;opacity:1}}</style>
   </defs>
-  <text x="38" y="51" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" letter-spacing=".2px" fill="url(#blue)" filter="url(#glow)" clip-path="url(#typing)">Ashish Dubey (codeash007) · MCA (AI &amp; ML) · Java + DSA · Web Development · AI Automation</text>
-  <rect class="cursor" x="42" y="22" width="3" height="36" rx="1.5" fill="#60a5fa" filter="url(#glow)"><animate attributeName="x" values="42;1340;1340;42" keyTimes="0;.52;.78;1" dur="12s" repeatCount="indefinite"/></rect>
+  <text x="38" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" letter-spacing=".2px" fill="url(#blue)" filter="url(#glow)" clip-path="url(#typing)">Ashish Dubey (codeash007) · MCA (AI &amp; ML) · Java + DSA · Web Development · AI Automation</text>
+  <rect class="cursor" x="42" y="22" width="3" height="42" rx="1.5" fill="#60a5fa" filter="url(#glow)"><animate attributeName="x" values="42;1540;1540;42" keyTimes="0;.52;.78;1" dur="12s" repeatCount="indefinite"/></rect>
 </svg>
