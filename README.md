@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Ashish Dubey (codeash007)</b> · MCA (AI &amp; ML) · Java + DSA · Web Development · AI Automation</p>
+<p align="center"><img src="./assets/identity-typewriter.svg" width="100%" alt="Ashish Dubey (codeash007), MCA AI and ML, Java and DSA, Web Development, and AI Automation animated typewriter line" /></p>
 <p align="center"><a href="https://ashish-nasirulla.netlify.app/">Live Portfolio</a> &nbsp;·&nbsp; <a href="mailto:ashishdubey76488@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/codeash._/">Instagram</a> &nbsp;·&nbsp; <a href="https://t.me/codeash1430">Telegram</a> &nbsp;·&nbsp; <a href="https://youtube.com/@ash_o_o">YouTube</a></p>
 
 **In focus.** I build practical applications while strengthening my Java, DSA, web development, AI/ML and automation skills. I am currently pursuing MCA (Hons.) in Artificial Intelligence and Machine Learning at Lovely Professional University.
