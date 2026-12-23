@@ -1,157 +1,77 @@
-<div align="center">
-
+<p align="center">
 <picture>
-  <img src="./assets/ashish-focus.svg" width="100%" alt="Animated Ashish Dubey developer profile hero with FormaPulse project focus" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
+  <img alt="Ashish Dubey (codeash007): MCA AI and ML student building practical web projects, Java DSA practice and AI automation. Animated focus dashboard with FormaPulse project status." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
+</p>
 
-# 👋 Hi, I'm Ashish Dubey
+<p align="center"><b>Ashish Dubey (codeash007)</b> · MCA (AI &amp; ML) · Java + DSA · Web Development · AI Automation</p>
+<p align="center"><a href="https://ashish-nasirulla.netlify.app/">Live Portfolio</a> &nbsp;·&nbsp; <a href="mailto:ashishdubey76488@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/codeash._/">Instagram</a> &nbsp;·&nbsp; <a href="https://t.me/codeash1430">Telegram</a> &nbsp;·&nbsp; <a href="https://youtube.com/@ash_o_o">YouTube</a></p>
 
-### 🚀 Aspiring Software Engineer · MCA (AI & ML) · Full-Stack Developer
+**In focus.** I build practical applications while strengthening my Java, DSA, web development, AI/ML and automation skills. I am currently pursuing MCA (Hons.) in Artificial Intelligence and Machine Learning at Lovely Professional University.
 
-📺 AI & Automation · 💻 Java + DSA · 🌐 Web Development · ⚙️ n8n Workflows · 🤖 Always learning
+**Currently hyperfocused on:** shipping portfolio-ready projects such as FormaPulse, improving problem-solving with Java and DSA, and preparing for software-engineering placements.
 
-<a href="https://ashish-nasirulla.netlify.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Portfolio-1F222E?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:ashishdubey76488@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/-Email-1F222E?style=for-the-badge&logo=mail&logoColor=white" alt="Email" /></a>
-<a href="https://www.instagram.com/codeash._/"><img src="https://custom-icon-badges.demolab.com/badge/-Instagram-1F222E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/codeash1430"><img src="https://custom-icon-badges.demolab.com/badge/-Telegram-1F222E?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://youtube.com/@ash_o_o"><img src="https://custom-icon-badges.demolab.com/badge/-YouTube-1F222E?style=for-the-badge&logo=video&logoColor=white" alt="YouTube" /></a>
-
-<br /><br />
-
-<a href="https://github.com/codeash007?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/codeash007?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" alt="Followers" /></a>
-<a href="https://github.com/codeash007?tab=repositories"><img src="https://custom-icon-badges.demolab.com/badge/-Repositories-1F222E?style=for-the-badge&logo=repo&logoColor=white" alt="Browse repositories" /></a>
-<a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=1F222E&label=PROFILE+VIEWS" alt="Profile views" /></a>
-
-</div>
-
----
-
-This is my GitHub profile repository: a visual home for my projects, learning journey, profile media, and developer links. For the complete project list, visit [all repositories](https://github.com/codeash007?tab=repositories).
-
-## 🎬 About Me
-
-<table>
-<tr>
-<td width="42%" valign="top" align="center">
-
-<a href="./assets/about-ashish.mp4"><img src="./assets/about-ashish.gif" width="100%" alt="Ashish Dubey cinematic developer introduction" /></a>
-
-<sub>▶ Click the animation to open the full video</sub>
-
-</td>
-<td width="58%" valign="top">
-
-I’m **Ashish Dubey**, an MCA (Hons.) student specialising in **Artificial Intelligence and Machine Learning** at Lovely Professional University.
-
-I build practical applications, practise problem-solving with Java and DSA, and explore AI-powered automation.
-
-- 💻 Java and Data Structures & Algorithms
-- 🌐 Web development and practical projects
-- 🤖 Artificial Intelligence, ML and AI agents
-- ⚙️ n8n workflows, APIs and automation
-- 🎯 Working towards becoming a professional software engineer
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 In Focus — Latest Project
-
-### FormaPulse · Interactive 3D Laboratory
+#### Signal
 
 <p align="center">
-  <a href="https://3-d-animated-ml.vercel.app/">
-    <img src="https://raw.githubusercontent.com/codeash007/-FormaPulse/main/docs/assets/formapulse-start-screen.webp" width="92%" alt="FormaPulse interactive 3D laboratory live demo thumbnail" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="Animated Ashish Dubey activity signal with learning, project and technology panels." src="./assets/adhd-signal-light.svg" width="100%">
+</picture>
 </p>
+
+<details>
+<summary><sub>Reading the signal</sub></summary>
+
+- **Focus:** practical project building, Java and DSA practice, and AI/ML foundations.
+- **Current build:** FormaPulse, an interactive 3D laboratory with hand gestures and a live browser demo.
+- **Learning path:** Python fundamentals, Java problem-solving, web development and workflow automation.
+- **Profile scope:** public projects, learning repositories, project archives and developer resources.
+
+</details>
+
+#### In Focus — Latest Project
+
+<a href="https://3-d-animated-ml.vercel.app/"><img src="https://raw.githubusercontent.com/codeash007/-FormaPulse/main/docs/assets/formapulse-start-screen.webp" width="100%" alt="Click to open the FormaPulse live demo" /></a>
 
 <p align="center"><sub>Click the screenshot to open the live FormaPulse demo.</sub></p>
 
-FormaPulse is a browser-based 3D laboratory built around particle scenes, hand tracking and gesture-driven exploration. It demonstrates **Three.js/WebGL, MediaPipe Hand Landmarker, Web Workers and the Web Audio API** in a portfolio-ready interactive project.
+**FormaPulse** is an interactive 3D laboratory built with particle scenes, browser hand tracking and gesture-driven exploration. It demonstrates Three.js/WebGL, MediaPipe Hand Landmarker, Web Workers and the Web Audio API in a placement-ready portfolio project.
+
+- **Live demo:** [3-d-animated-ml.vercel.app](https://3-d-animated-ml.vercel.app/)
+- **Project repository:** [-FormaPulse](https://github.com/codeash007/-FormaPulse)
+- **Demo video:** [Open the actual MP4 demo](https://drive.google.com/file/d/1D4MQwA08sX9GbsjXFFqNdcaPN-mbT2Bt/view?usp=drivesdk)
+
+#### Open tabs
+
+- `TAB 01` **[FormaPulse](https://github.com/codeash007/-FormaPulse)** · Interactive 3D laboratory with MediaPipe hand tracking, particle forms and a verified Vercel demo.<br>
+  <sub>JavaScript · Three.js · WebGL · MediaPipe</sub>
+- `TAB 02` **[Java & DSA Journey](https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-)** · Ongoing practice in Java, data structures and algorithms.<br>
+  <sub>Java · Problem solving · Learning</sub>
+- `TAB 03` **[Python Learning Journey](https://github.com/codeash007/90-Days-Code-Journey-Python-with-AI-ML)** · Beginner Python fundamentals and future AI/ML preparation.<br>
+  <sub>Python · Fundamentals · AI/ML path</sub>
+- `TAB 04` **[Virtual Voice Assistant](https://github.com/codeash007/Virtual--Voice-Assistant)** · Browser voice assistant archive using JavaScript and the Web Speech API.<br>
+  <sub>JavaScript · Web Speech API · Browser</sub>
+- `TAB 05` **[Chat Bot](https://github.com/codeash007/Chat-Bot)** · Archive-based browser chatbot project for front-end interaction practice.<br>
+  <sub>HTML · CSS · JavaScript</sub>
+
+#### About me
 
 <p align="center">
-  <a href="https://3-d-animated-ml.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Open%20Live%20Demo-1F222E?style=for-the-badge&logo=globe&logoColor=white" alt="Open FormaPulse live demo" /></a>
-  <a href="https://github.com/codeash007/-FormaPulse"><img src="https://custom-icon-badges.demolab.com/badge/-View%20Repository-1F222E?style=for-the-badge&logo=repo&logoColor=white" alt="View FormaPulse repository" /></a>
+<a href="./assets/about-ashish.mp4"><img src="./assets/about-ashish.gif" width="72%" alt="Ashish Dubey animated developer introduction" /></a>
+<br><sub>Click the animation to open the introduction video.</sub>
 </p>
 
-## 📘 Open Tabs — Selected Projects
+#### Tools I use
 
-<a href="https://github.com/codeash007/Chat-Bot"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Chat-Bot&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Chat Bot" /></a>
-<a href="https://github.com/codeash007/Ai_powered-fitness"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Ai_powered-fitness&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="AI Powered Fitness" /></a>
-<a href="https://github.com/codeash007/Virtual--Voice-Assistant"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Virtual--Voice-Assistant&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Virtual Voice Assistant" /></a>
-<a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=90-Days-Code-Journey-with-Java-Dsa-&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Java DSA Challenge" /></a>
-<a href="https://github.com/codeash007/snack.github"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=snack.github&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Snack Game" /></a>
-<a href="https://github.com/codeash007?tab=repositories"><img src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repositories-1F222E?style=for-the-badge&logo=repo&logoColor=white" alt="All repositories" /></a>
+`Java` · `Python` · `JavaScript` · `HTML` · `CSS` · `Three.js` · `MediaPipe` · `Web Audio API` · `n8n` · `Git` · `GitHub` · `VS Code`
 
----
+#### Learning next
 
-## 🛠️ My Favorite Tools
+Java and DSA problem-solving · AI/ML fundamentals · full-stack web development · browser-based computer vision · workflow automation
 
-### 👨‍💻 Programming and Markup Languages
-
-<a href="https://github.com/codeash007?tab=repositories&q=&language=java"><img src="https://custom-icon-badges.demolab.com/badge/Java-007396.svg?logo=java&logoColor=white" alt="Java" /></a>
-<img src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/HTML-E34F26.svg?logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css3&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black" alt="JavaScript" />
-
-### ⚛️ Frameworks and Libraries
-
-<img src="https://img.shields.io/badge/React-20232a.svg?logo=react&logoColor=%2361DAFB" alt="React" />
-<img src="https://img.shields.io/badge/MySQL-00f.svg?logo=mysql&logoColor=white" alt="MySQL" />
-
-### ⚙️ AI, Automation and Development
-
-<img src="https://custom-icon-badges.demolab.com/badge/n8n-EA4B71.svg?logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://custom-icon-badges.demolab.com/badge/AI%20%26%20ML-8B5CF6.svg?logo=ai" alt="AI and ML" />
-<img src="https://custom-icon-badges.demolab.com/badge/DSA-238636.svg?logo=code" alt="DSA" />
-<img src="https://img.shields.io/badge/Git-F05033.svg?logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white" alt="VS Code" />
-
----
-
-## 📊 Stats and Activity
-
-### 🔥 Streak Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=codeash007&theme=react&hide_border=true" alt="GitHub streak" />
-
-<br /><br />
-
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=codeash007&show_icons=true&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&count_private=true" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=codeash007&layout=compact&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true" alt="Top languages" />
-
-</div>
-
----
-
-## ⚙️ My n8n Automation Path
-
-<div align="center">
-
-<img src="./assets/n8n-automation-flow.svg" width="100%" alt="n8n automation workflow from trigger to AI processing and delivery" />
-
-</div>
-
-**Trigger → n8n Workflow → AI Core → Deliver**
-
----
-
-## 🌱 Currently Learning
-
-<a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://custom-icon-badges.demolab.com/badge/-Java%20%26%20DSA%20Quest-1F222E?style=for-the-badge&logo=code&logoColor=white" alt="Java and DSA" /></a>
-<a href="https://github.com/codeash007/Ai_powered-fitness"><img src="https://custom-icon-badges.demolab.com/badge/-AI%20%26%20ML%20Exploration-1F222E?style=for-the-badge&logo=rocket&logoColor=white" alt="AI and ML" /></a>
-<a href="https://github.com/codeash007/Chat-Bot"><img src="https://custom-icon-badges.demolab.com/badge/-Web%20Development-1F222E?style=for-the-badge&logo=browser&logoColor=white" alt="Web development" /></a>
-<a href="https://github.com/codeash007/Virtual--Voice-Assistant"><img src="https://custom-icon-badges.demolab.com/badge/-Automation%20%26%20AI%20Agents-1F222E?style=for-the-badge&logo=workflow&logoColor=white" alt="Automation" /></a>
-
----
-
-## 🐍 Contributions
+#### Contributions
 
 <div align="center">
 
@@ -159,18 +79,11 @@ FormaPulse is a browser-based 3D laboratory built around particle scenes, hand t
 
 </div>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
+  <img alt="Animated closing card: building consistently and growing as an engineer." src="./assets/adhd-end-light.svg" width="100%">
+</picture>
+</p>
 
-## 🤝 Let's Build Something Together
-
-<div align="center">
-
-<a href="https://ashish-nasirulla.netlify.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Portfolio-1F222E?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:ashishdubey76488@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/-Email-1F222E?style=for-the-badge&logo=mail&logoColor=white" alt="Email" /></a>
-<a href="https://t.me/codeash1430"><img src="https://custom-icon-badges.demolab.com/badge/-Telegram-1F222E?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-
-<br /><br />
-
-**Learning every day · Building consistently · Growing as an engineer**
-
-</div>
+<p align="center"><sub>Learning every day · Building consistently · Growing as an engineer</sub></p>
