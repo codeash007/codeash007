@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Ashish Dubey — AI and ML developer profile hero</title>
+  <desc id="desc">An original dark animated developer profile card with a moving focus line, project panels, and FormaPulse live status.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#090d18"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1c1028"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7ee787"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9fb3c8" stroke-opacity=".08"/></pattern>
+    <style>
+      .scan{animation:scan 4.8s ease-in-out infinite}
+      .pulse{animation:pulse 2.2s ease-in-out infinite}
+      .float{animation:float 5s ease-in-out infinite}
+      .blink{animation:blink 1.2s steps(2,end) infinite}
+      @keyframes scan{0%,100%{transform:translateX(-520px);opacity:0}15%{opacity:1}50%{transform:translateX(520px);opacity:1}70%{opacity:0}}
+      @keyframes pulse{50%{opacity:.35;transform:scale(1.18)}}
+      @keyframes float{50%{transform:translateY(-7px)}}
+      @keyframes blink{50%{opacity:.25}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="23" fill="url(#grid)" stroke="#334155"/>
+  <circle cx="1030" cy="110" r="170" fill="#7c3aed" opacity=".12" filter="url(#glow)"/>
+  <circle cx="190" cy="350" r="140" fill="#2563eb" opacity=".1" filter="url(#glow)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="58" y="62" fill="#94a3b8" font-size="13" letter-spacing="3">PROFILE / ASHISH_DUBEY</text>
+    <circle cx="1110" cy="48" r="6" fill="#7ee787" class="pulse"/>
+    <text x="1126" y="53" fill="#7ee787" font-size="12">ONLINE</text>
+
+    <text x="58" y="164" fill="#f8fafc" font-family="Inter, ui-sans-serif, sans-serif" font-size="52" font-weight="700">Ashish Dubey</text>
+    <text x="62" y="202" fill="#a5b4fc" font-family="Inter, ui-sans-serif, sans-serif" font-size="18">MCA (AI &amp; ML) · software engineer in progress</text>
+    <text x="62" y="246" fill="#cbd5e1" font-family="Inter, ui-sans-serif, sans-serif" font-size="16">Java + DSA  ·  Web development  ·  AI automation</text>
+
+    <g class="float">
+      <rect x="710" y="104" width="410" height="224" rx="14" fill="#0b1220" fill-opacity=".88" stroke="#334155"/>
+      <text x="738" y="138" fill="#64748b" font-size="12" letter-spacing="2">CURRENT FOCUS</text>
+      <text x="738" y="180" fill="#f8fafc" font-size="22" font-weight="700">FormaPulse</text>
+      <text x="738" y="207" fill="#94a3b8" font-size="14">interactive 3D laboratory</text>
+      <rect x="738" y="232" width="342" height="1" fill="#334155"/>
+      <text x="738" y="264" fill="#7ee787" font-size="13">● LIVE DEMO</text>
+      <text x="884" y="264" fill="#58a6ff" font-size="13">WebGL / MediaPipe</text>
+      <text x="738" y="294" fill="#94a3b8" font-size="12">hand tracking · particle scenes · gestures</text>
+    </g>
+
+    <g opacity=".8">
+      <text x="62" y="338" fill="#64748b" font-size="12">BUILDING PRACTICALLY</text>
+      <rect x="62" y="354" width="440" height="2" fill="#334155"/>
+      <rect x="62" y="354" width="220" height="2" fill="url(#line)" class="scan"/>
+      <text x="62" y="386" fill="#94a3b8" font-size="13">AI / ML foundations</text>
+      <text x="250" y="386" fill="#94a3b8" font-size="13">automation workflows</text>
+      <text x="62" y="414" fill="#64748b" font-size="12">github.com/codeash007</text>
+      <text x="466" y="414" fill="#7ee787" font-size="12" class="blink">_</text>
+    </g>
+  </g>
+</svg>

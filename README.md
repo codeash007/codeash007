@@ -1,5 +1,9 @@
 <div align="center">
 
+<picture>
+  <img src="./assets/ashish-focus.svg" width="100%" alt="Animated Ashish Dubey developer profile hero with FormaPulse project focus" />
+</picture>
+
 # 👋 Hi, I'm Ashish Dubey
 
 ### 🚀 Aspiring Software Engineer · MCA (AI & ML) · Full-Stack Developer
