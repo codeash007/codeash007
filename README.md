@@ -9,9 +9,7 @@
 <p align="center">
   <a href="https://ashish-nasirulla.netlify.app/"><img src="https://cdn.simpleicons.org/netlify/00C7B7" width="32" height="32" alt="Portfolio" /></a>&nbsp;&nbsp;
   <a href="mailto:ashishdubey76488@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" /></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/codeash._/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/ashishdubey007/"><img src="./assets/linkedin-3d.svg" width="32" height="32" alt="LinkedIn 3D logo" /></a>&nbsp;&nbsp;
-  <a href="https://t.me/codeash1430"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" height="32" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/ashishdubey007/"><img src="./assets/linkedin-3d.svg" width="32" height="32" alt="LinkedIn 3D logo" /></a>
 </p>
 
 <p align="center">
