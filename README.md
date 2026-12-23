@@ -93,7 +93,6 @@
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,js,html,css,threejs,git,github,vscode&perline=9" alt="Java, Python, JavaScript, HTML, CSS, Three.js, Git, GitHub and VS Code icons" /></a>
 </p>
-<p align="center"><sub>Java · Python · JavaScript · HTML · CSS · Three.js · MediaPipe · Web Audio API · n8n · Git · GitHub · VS Code</sub></p>
 
 #### Learning next
 
