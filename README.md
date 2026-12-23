@@ -10,8 +10,7 @@
   <a href="https://ashish-nasirulla.netlify.app/"><img src="https://cdn.simpleicons.org/netlify/00C7B7" width="32" height="32" alt="Portfolio" /></a>&nbsp;&nbsp;
   <a href="mailto:ashishdubey76488@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" /></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/codeash._/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram" /></a>&nbsp;&nbsp;
-  <a href="https://t.me/codeash1430"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" height="32" alt="Telegram" /></a>&nbsp;&nbsp;
-  <a href="https://youtube.com/@ash_o_o"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="32" height="32" alt="YouTube" /></a>
+  <a href="https://t.me/codeash1430"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" height="32" alt="Telegram" /></a>
 </p>
 
 **In focus.** I build practical applications while strengthening my Java, DSA, web development, AI/ML and automation skills. I am currently pursuing MCA (Hons.) in Artificial Intelligence and Machine Learning at Lovely Professional University.
