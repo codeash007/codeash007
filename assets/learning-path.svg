@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ashish Dubey learning roadmap</title>
+  <desc id="desc">Animated roadmap for Java and DSA, AI and ML, full-stack development, computer vision, and workflow automation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.5" stop-color="#111936"/><stop offset="1" stop-color="#1b1235"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .title{font:700 22px Arial,sans-serif;fill:#f8fafc;letter-spacing:1px}.label{font:600 14px Arial,sans-serif;fill:#e2e8f0}.small{font:12px Arial,sans-serif;fill:#94a3b8}.node{animation:pulse 2.8s ease-in-out infinite}.node:nth-of-type(2){animation-delay:.35s}.node:nth-of-type(3){animation-delay:.7s}.node:nth-of-type(4){animation-delay:1.05s}.node:nth-of-type(5){animation-delay:1.4s}.travel{stroke-dasharray:14 18;animation:travel 5s linear infinite}.spark{animation:float 3s ease-in-out infinite alternate}@keyframes travel{to{stroke-dashoffset:-160}}@keyframes pulse{0%,100%{transform:scale(1);opacity:.82}50%{transform:scale(1.18);opacity:1}}@keyframes float{to{transform:translateY(-8px);opacity:.35}}@media (prefers-reduced-motion:reduce){.node,.travel,.spark{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <circle class="spark" cx="104" cy="54" r="2" fill="#67e8f9"/><circle class="spark" cx="1075" cy="70" r="3" fill="#c4b5fd"/><circle class="spark" cx="1140" cy="225" r="2" fill="#fb7185"/>
+  <text x="52" y="54" class="title">LEARNING NEXT / 2026</text><text x="52" y="78" class="small">Building one strong layer at a time</text>
+  <path d="M105 165 C250 120 350 205 500 162 S760 122 905 165 S1050 200 1100 145" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <path class="travel" d="M105 165 C250 120 350 205 500 162 S760 122 905 165 S1050 200 1100 145" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+  <g class="node" transform="translate(105 165)"><circle r="20" fill="#0e7490" stroke="#67e8f9" stroke-width="3" filter="url(#glow)"/><text x="0" y="5" text-anchor="middle" class="label">01</text></g>
+  <g class="node" transform="translate(360 173)"><circle r="20" fill="#6d28d9" stroke="#c4b5fd" stroke-width="3" filter="url(#glow)"/><text x="0" y="5" text-anchor="middle" class="label">02</text></g>
+  <g class="node" transform="translate(610 148)"><circle r="20" fill="#be185d" stroke="#f9a8d4" stroke-width="3" filter="url(#glow)"/><text x="0" y="5" text-anchor="middle" class="label">03</text></g>
+  <g class="node" transform="translate(855 158)"><circle r="20" fill="#c2410c" stroke="#fdba74" stroke-width="3" filter="url(#glow)"/><text x="0" y="5" text-anchor="middle" class="label">04</text></g>
+  <g class="node" transform="translate(1100 145)"><circle r="20" fill="#15803d" stroke="#86efac" stroke-width="3" filter="url(#glow)"/><text x="0" y="5" text-anchor="middle" class="label">05</text></g>
+  <text x="105" y="224" text-anchor="middle" class="label">Java + DSA</text><text x="360" y="224" text-anchor="middle" class="label">AI / ML</text><text x="610" y="224" text-anchor="middle" class="label">Full-stack</text><text x="855" y="224" text-anchor="middle" class="label">Computer Vision</text><text x="1100" y="224" text-anchor="middle" class="label">n8n Automation</text>
+  <text x="105" y="247" text-anchor="middle" class="small">Problem solving</text><text x="360" y="247" text-anchor="middle" class="small">Foundations</text><text x="610" y="247" text-anchor="middle" class="small">Product building</text><text x="855" y="247" text-anchor="middle" class="small">Browser AI</text><text x="1100" y="247" text-anchor="middle" class="small">Smart workflows</text>
+</svg>

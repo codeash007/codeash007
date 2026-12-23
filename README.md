@@ -55,11 +55,16 @@
 
 #### Tools I use
 
-`Java` · `Python` · `JavaScript` · `HTML` · `CSS` · `Three.js` · `MediaPipe` · `Web Audio API` · `n8n` · `Git` · `GitHub` · `VS Code`
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,js,html,css,threejs,git,github,vscode&perline=9" alt="Java, Python, JavaScript, HTML, CSS, Three.js, Git, GitHub and VS Code icons" /></a>
+</p>
+<p align="center"><sub>Java · Python · JavaScript · HTML · CSS · Three.js · MediaPipe · Web Audio API · n8n · Git · GitHub · VS Code</sub></p>
 
 #### Learning next
 
-Java and DSA problem-solving · AI/ML fundamentals · full-stack web development · browser-based computer vision · workflow automation
+<p align="center">
+  <img src="./assets/learning-path.svg" width="100%" alt="Animated learning roadmap: Java and DSA, AI and ML, full-stack development, computer vision and n8n automation" />
+</p>
 
 #### Contributions
 
