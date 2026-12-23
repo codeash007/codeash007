@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="72" viewBox="0 0 520 72" role="img" aria-labelledby="title desc">
+  <title id="title">VIBENEST</title>
+  <desc id="desc">Animated three-dimensional gradient title plate for the VIBENEST project.</desc>
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset=".45" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>@keyframes shine{0%,55%{opacity:.15;transform:translateX(-80px)}75%,100%{opacity:.7;transform:translateX(520px)}}.shine{animation:shine 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.shine{animation:none;opacity:.35}}</style>
+  </defs>
+  <rect x="12" y="13" width="496" height="46" rx="12" fill="#0f172a" opacity=".65" filter="url(#soft)"/>
+  <text x="260" y="55" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="39" font-weight="900" letter-spacing="1.2" fill="url(#edge)">VIBENEST</text>
+  <text x="260" y="49" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="39" font-weight="900" letter-spacing="1.2" fill="url(#face)">VIBENEST</text>
+  <rect class="shine" x="18" y="20" width="38" height="34" rx="10" fill="#fff" opacity=".25" transform="skewX(-18)"/>
+</svg>

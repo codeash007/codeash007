@@ -61,29 +61,29 @@
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/CampusConnect"><img src="./assets/project-campusconnect.png" width="100%" alt="CampusConnect clickable project thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/CampusConnect">CampusConnect</a></h4>
+      <p align="center"><a href="https://github.com/codeash007/CampusConnect"><img src="./assets/campusconnect-title.svg" width="100%" alt="CampusConnect animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/CampusConnect"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open CampusConnect repository" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/project-neurolingua.png" width="100%" alt="NeuroLingua AI clickable project thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/neurolingua-ai">NeuroLingua AI</a></h4>
+      <p align="center"><a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/neurolingua-title.svg" width="100%" alt="NeuroLingua AI animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/neurolingua-ai"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open NeuroLingua AI repository" /></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/project-vibenest.png" width="100%" alt="VibeNest social platform clickable project thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/vibenest-social-platform">VibeNest Social Platform</a></h4>
+      <p align="center"><a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/vibenest-title.svg" width="100%" alt="VibeNest animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/vibenest-social-platform"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open VibeNest repository" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/project-ai-disease.png" width="100%" alt="AI disease prediction project clickable thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System">AI Disease Prediction System</a></h4>
+      <p align="center"><a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/ai-disease-title.svg" width="100%" alt="AI Disease Prediction animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open AI disease prediction repository" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="./assets/project-java-dsa.png" width="100%" alt="Java and DSA journey clickable project thumbnail" /></a>
-      <h4><a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-">Java &amp; DSA Journey</a></h4>
+      <p align="center"><a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="./assets/java-dsa-title.svg" width="100%" alt="Java and DSA animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open Java and DSA repository" /></a>
     </td>
   </tr>
