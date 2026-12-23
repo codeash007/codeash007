@@ -40,18 +40,50 @@
   <a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=fb8c00&label=Profile%20Views" alt="GitHub profile views" /></a>
 </p>
 
-#### Open tabs
+#### Projects
 
-- `TAB 01` **[FormaPulse](https://github.com/codeash007/-FormaPulse)** · Interactive 3D laboratory with MediaPipe hand tracking, particle forms and a verified Vercel demo.<br>
-  <sub>JavaScript · Three.js · WebGL · MediaPipe</sub>
-- `TAB 02` **[Java & DSA Journey](https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-)** · Ongoing practice in Java, data structures and algorithms.<br>
-  <sub>Java · Problem solving · Learning</sub>
-- `TAB 03` **[Python Learning Journey](https://github.com/codeash007/90-Days-Code-Journey-Python-with-AI-ML)** · Beginner Python fundamentals and future AI/ML preparation.<br>
-  <sub>Python · Fundamentals · AI/ML path</sub>
-- `TAB 04` **[Virtual Voice Assistant](https://github.com/codeash007/Virtual--Voice-Assistant)** · Browser voice assistant archive using JavaScript and the Web Speech API.<br>
-  <sub>JavaScript · Web Speech API · Browser</sub>
-- `TAB 05` **[Chat Bot](https://github.com/codeash007/Chat-Bot)** · Archive-based browser chatbot project for front-end interaction practice.<br>
-  <sub>HTML · CSS · JavaScript</sub>
+<p align="center">
+  <img src="./assets/projects-shuffle.svg" width="100%" alt="Animated latest builds shuffle banner" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://3-d-animated-ml.vercel.app/"><img src="https://github.com/codeash007/-FormaPulse/raw/refs/heads/main/docs/assets/formapulse-start-screen.webp" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/-FormaPulse">FormaPulse</a></h4>
+      <sub>Interactive 3D particle laboratory with browser hand tracking and gesture-driven exploration.<br><b>Three.js · WebGL · MediaPipe · Web Audio API</b><br><a href="https://3-d-animated-ml.vercel.app/">Live demo</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codeash007/CampusConnect"><img src="https://opengraph.githubassets.com/1/codeash007/CampusConnect" width="100%" alt="CampusConnect clickable project thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/CampusConnect">CampusConnect</a></h4>
+      <sub>Backend-connected verified campus community MVP.<br><b>TypeScript · Full-stack development</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codeash007/neurolingua-ai"><img src="https://opengraph.githubassets.com/1/codeash007/neurolingua-ai" width="100%" alt="NeuroLingua AI clickable project thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/neurolingua-ai">NeuroLingua AI</a></h4>
+      <sub>Transparent natural language understanding workspace by Ashish Dubey.<br><b>JavaScript · AI/ML foundations</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="https://opengraph.githubassets.com/1/codeash007/vibenest-social-platform" width="100%" alt="VibeNest social platform clickable project thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/vibenest-social-platform">VibeNest Social Platform</a></h4>
+      <sub>A social-platform project focused on expressive web interaction and community experiences.<br><b>JavaScript · Web development</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="https://opengraph.githubassets.com/1/codeash007/AI-Based-Disease-Prediction-System" width="100%" alt="AI disease prediction project clickable thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System">AI Disease Prediction System</a></h4>
+      <sub>Machine-learning project exploring data-driven disease prediction workflows.<br><b>Jupyter Notebook · AI/ML</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://opengraph.githubassets.com/1/codeash007/90-Days-Code-Journey-with-Java-Dsa-" width="100%" alt="Java and DSA journey clickable project thumbnail" /></a>
+      <h4><a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-">Java &amp; DSA Journey</a></h4>
+      <sub>Ongoing problem-solving practice in Java, data structures and algorithms.<br><b>Java · Problem solving · Learning</b></sub>
+    </td>
+  </tr>
+</table>
 
 #### Tools I use
 
