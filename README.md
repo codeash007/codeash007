@@ -40,7 +40,6 @@
 
 <p align="center">
   <a href="https://github.com/codeash007"><img src="https://img.shields.io/github/followers/codeash007?style=for-the-badge&logo=github&label=Followers&color=238636" alt="GitHub followers" /></a>
-  <a href="https://github.com/codeash007?tab=repositories"><img src="https://img.shields.io/github/repos/codeash007?style=for-the-badge&logo=github&label=Repos&color=0969da" alt="Public repositories" /></a>
   <a href="https://github.com/codeash007?tab=stars"><img src="https://img.shields.io/github/stars/codeash007?style=for-the-badge&logo=github&label=Stars&color=8250df" alt="Total repository stars" /></a>
   <a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=fb8c00&label=Views" alt="GitHub profile views" /></a>
 </p>
