@@ -31,17 +31,14 @@
 
 </details>
 
-#### In Focus — Latest Project
+#### GitHub snapshot
 
-<a href="https://3-d-animated-ml.vercel.app/"><img src="https://raw.githubusercontent.com/codeash007/-FormaPulse/main/docs/assets/formapulse-start-screen.webp" width="100%" alt="Click to open the FormaPulse live demo" /></a>
-
-<p align="center"><sub>Click the screenshot to open the live FormaPulse demo.</sub></p>
-
-**FormaPulse** is an interactive 3D laboratory built with particle scenes, browser hand tracking and gesture-driven exploration. It demonstrates Three.js/WebGL, MediaPipe Hand Landmarker, Web Workers and the Web Audio API in a placement-ready portfolio project.
-
-- **Live demo:** [3-d-animated-ml.vercel.app](https://3-d-animated-ml.vercel.app/)
-- **Project repository:** [-FormaPulse](https://github.com/codeash007/-FormaPulse)
-- **Demo video:** [Open the actual MP4 demo](https://drive.google.com/file/d/1D4MQwA08sX9GbsjXFFqNdcaPN-mbT2Bt/view?usp=drivesdk)
+<p align="center">
+  <a href="https://github.com/codeash007"><img src="https://img.shields.io/github/followers/codeash007?style=for-the-badge&logo=github&label=Followers&color=238636" alt="GitHub followers" /></a>
+  <a href="https://github.com/codeash007?tab=repositories"><img src="https://img.shields.io/github/repos/codeash007?style=for-the-badge&logo=github&label=Public%20Repos&color=0969da" alt="Public repositories" /></a>
+  <a href="https://github.com/codeash007?tab=stars"><img src="https://img.shields.io/github/stars/codeash007?style=for-the-badge&logo=github&label=Total%20Stars&color=8250df" alt="Total repository stars" /></a>
+  <a href="https://github.com/codeash007"><img src="https://komarev.com/ghpvc/?username=codeash007&style=for-the-badge&color=fb8c00&label=Profile%20Views" alt="GitHub profile views" /></a>
+</p>
 
 #### Open tabs
 
@@ -55,13 +52,6 @@
   <sub>JavaScript · Web Speech API · Browser</sub>
 - `TAB 05` **[Chat Bot](https://github.com/codeash007/Chat-Bot)** · Archive-based browser chatbot project for front-end interaction practice.<br>
   <sub>HTML · CSS · JavaScript</sub>
-
-#### About me
-
-<p align="center">
-<a href="./assets/about-ashish.mp4"><img src="./assets/about-ashish.gif" width="72%" alt="Ashish Dubey animated developer introduction" /></a>
-<br><sub>Click the animation to open the introduction video.</sub>
-</p>
 
 #### Tools I use
 
