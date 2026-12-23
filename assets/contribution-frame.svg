@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title desc">
+  <title id="title">Live contribution flow</title>
+  <desc id="desc">Animated neon contribution flow frame for Ashish Dubey's GitHub activity snake.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".5" stop-color="#111c3d"/><stop offset="1" stop-color="#210f35"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f43f5e"/></linearGradient>
+    <pattern id="grid" width="32" height="24" patternUnits="userSpaceOnUse"><path d="M32 0H0V24" fill="none" stroke="#334155" stroke-width=".7" opacity=".5"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .scan{animation:scan 4s linear infinite}.pulse{animation:pulse 2.2s ease-in-out infinite}.dash{stroke-dasharray:12 18;animation:dash 5s linear infinite}@keyframes scan{from{transform:translateX(-180px);opacity:.1}35%{opacity:.65}to{transform:translateX(1380px);opacity:0}}@keyframes pulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}@keyframes dash{to{stroke-dashoffset:-150}}@media(prefers-reduced-motion:reduce){.scan,.pulse,.dash{animation:none}}
+    </style>
+  </defs>
+  <rect x="8" y="8" width="1184" height="104" rx="20" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="28" y="24" width="1144" height="72" rx="14" fill="url(#grid)" opacity=".9"/>
+  <path class="dash" d="M42 81 C160 34 240 90 350 53 S570 38 680 70 S890 91 1010 48 S1100 40 1158 60" fill="none" stroke="url(#edge)" stroke-width="2" opacity=".7"/>
+  <path class="scan" d="M0 22V98" stroke="#67e8f9" stroke-width="4" filter="url(#glow)"/>
+  <circle class="pulse" cx="350" cy="53" r="4" fill="#67e8f9" filter="url(#glow)"/><circle class="pulse" cx="680" cy="70" r="4" fill="#a78bfa" filter="url(#glow)"/><circle class="pulse" cx="1010" cy="48" r="4" fill="#fb7185" filter="url(#glow)"/>
+  <text x="58" y="52" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,monospace" font-size="17" font-weight="700" letter-spacing="2">CONTRIBUTION FLOW</text>
+  <text x="58" y="75" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,monospace" font-size="11" letter-spacing="1">LIVE ACTIVITY · BUILDING CONSISTENTLY · GITHUB SNAKE</text>
+  <circle cx="1132" cy="38" r="5" fill="#22c55e" filter="url(#glow)"/><text x="1145" y="42" text-anchor="end" fill="#86efac" font-family="Arial,sans-serif" font-size="11" font-weight="700">LIVE</text>
+</svg>
