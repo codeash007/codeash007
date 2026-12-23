@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn</title>
+  <desc id="desc">Blue three-dimensional LinkedIn logo.</desc>
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset=".48" stop-color="#0A66C2"/><stop offset="1" stop-color="#075985"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#064e8c"/><stop offset="1" stop-color="#031b3d"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur in="SourceAlpha" stdDeviation="2"/><feOffset dy="3"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>@keyframes shine{0%,55%{opacity:.12;transform:translateX(-30px)}75%,100%{opacity:.65;transform:translateX(70px)}}.shine{animation:shine 3.5s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.shine{animation:none;opacity:.3}}</style>
+  </defs>
+  <rect x="9" y="10" width="46" height="46" rx="11" fill="url(#edge)" filter="url(#shadow)"/>
+  <rect x="7" y="7" width="46" height="46" rx="11" fill="url(#face)" stroke="#7dd3fc" stroke-width="1.5"/>
+  <rect class="shine" x="12" y="11" width="9" height="38" rx="5" fill="#fff" opacity=".22" transform="skewX(-14)"/>
+  <circle cx="19" cy="19" r="3.1" fill="#fff"/>
+  <rect x="16.2" y="25" width="5.7" height="17" rx="1.2" fill="#fff"/>
+  <path d="M26 25h5.5v2.4c1.7-2.1 4-3.1 6.5-3.1 5 0 8 3.2 8 9.2V42h-5.7v-7.4c0-2.7-.9-4.7-3.3-4.7-2.6 0-3.7 1.8-3.7 4.9V42H26V25z" fill="#fff"/>
+</svg>
