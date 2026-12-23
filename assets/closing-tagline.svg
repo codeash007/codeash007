@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="58" viewBox="0 0 900 58" role="img" aria-labelledby="title desc">
+  <title id="title">Learning every day, building consistently, growing as an engineer</title>
+  <desc id="desc">Animated closing tagline for Ashish Dubey's profile.</desc>
+  <defs>
+    <linearGradient id="text" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.tag{animation:float 3s ease-in-out infinite}.spark{animation:blink 1.5s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(2px);opacity:.72}50%{transform:translateY(-2px);opacity:1}}@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.tag,.spark{animation:none}}</style>
+  </defs>
+  <circle class="spark" cx="68" cy="29" r="4" fill="#67e8f9" filter="url(#glow)"/><circle class="spark" cx="832" cy="29" r="4" fill="#f472b6" filter="url(#glow)"/>
+  <text class="tag" x="450" y="37" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.2" fill="url(#text)" filter="url(#glow)">Learning every day · Building consistently · Growing as an engineer</text>
+</svg>

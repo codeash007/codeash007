@@ -116,4 +116,4 @@
 </picture>
 </p>
 
-<p align="center"><sub>Learning every day · Building consistently · Growing as an engineer</sub></p>
+<p align="center"><img src="./assets/closing-tagline.svg" width="100%" alt="Animated tagline: Learning every day, building consistently, growing as an engineer" /></p>
