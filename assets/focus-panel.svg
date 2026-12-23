@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Ashish Dubey focus panel</title>
+  <desc id="desc">Animated focus and hyperfocus cards describing Ashish Dubey's practical projects, AI and ML studies, Java and DSA practice, and placement preparation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081126"/><stop offset=".55" stop-color="#172554"/><stop offset="1" stop-color="#3b0764"/></linearGradient>
+    <linearGradient id="cyan" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="pink" x1="0" x2="1"><stop stop-color="#c084fc"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .card1{animation:rise 5s ease-in-out infinite}.card2{animation:rise 5s 1.2s ease-in-out infinite}.dot{animation:blink 2s ease-in-out infinite}.line{stroke-dasharray:10 16;animation:flow 5s linear infinite}@keyframes rise{0%,100%{transform:translateY(8px);opacity:.78}50%{transform:translateY(0);opacity:1}}@keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}@keyframes flow{to{stroke-dashoffset:-130}}@media(prefers-reduced-motion:reduce){.card1,.card2,.dot,.line{animation:none}}
+    </style>
+  </defs>
+  <rect x="8" y="8" width="1184" height="244" rx="24" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <path class="line" d="M35 28H1165" stroke="url(#cyan)" stroke-width="2" opacity=".8"/>
+  <circle class="dot" cx="1150" cy="28" r="5" fill="#67e8f9" filter="url(#glow)"/>
+  <g class="card1"><rect x="35" y="52" width="550" height="160" rx="18" fill="#0f172a" opacity=".86" stroke="#22d3ee" stroke-width="1.5"/><circle cx="68" cy="86" r="8" fill="#22d3ee" filter="url(#glow)"/><text x="91" y="93" fill="#67e8f9" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1">IN FOCUS</text><text x="58" y="125" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="14">Building practical applications while strengthening</text><text x="58" y="149" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="14">Java, DSA, web development, AI/ML and automation.</text><text x="58" y="181" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">MCA (Hons.) · Artificial Intelligence &amp; Machine Learning</text><text x="58" y="201" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Lovely Professional University</text></g>
+  <g class="card2"><rect x="615" y="52" width="550" height="160" rx="18" fill="#0f172a" opacity=".86" stroke="#c084fc" stroke-width="1.5"/><circle cx="648" cy="86" r="8" fill="#c084fc" filter="url(#glow)"/><text x="671" y="93" fill="#d8b4fe" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1">HYPERFOCUS</text><text x="638" y="125" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="14">Shipping portfolio-ready builds such as FormaPulse,</text><text x="638" y="149" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="14">improving Java + DSA problem-solving every day.</text><text x="638" y="181" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">AI/ML foundations · Placement preparation</text><text x="638" y="201" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Building consistently, learning continuously.</text></g>
+</svg>

@@ -13,9 +13,9 @@
   <a href="https://t.me/codeash1430"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" height="32" alt="Telegram" /></a>
 </p>
 
-**In focus.** I build practical applications while strengthening my Java, DSA, web development, AI/ML and automation skills. I am currently pursuing MCA (Hons.) in Artificial Intelligence and Machine Learning at Lovely Professional University.
-
-**Currently hyperfocused on:** shipping portfolio-ready projects such as FormaPulse, improving problem-solving with Java and DSA, and preparing for software-engineering placements.
+<p align="center">
+  <img src="./assets/focus-panel.svg" width="100%" alt="Animated focus panel: Ashish Dubey builds practical applications, studies AI and ML, practices Java and DSA, and prepares for software-engineering placements." />
+</p>
 
 #### Signal
 
