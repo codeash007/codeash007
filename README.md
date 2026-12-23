@@ -53,7 +53,26 @@ I build practical applications, practise problem-solving with Java and DSA, and 
 
 ---
 
-## 📘 My Top Projects
+## 🎯 In Focus — Latest Project
+
+### FormaPulse · Interactive 3D Laboratory
+
+<p align="center">
+  <a href="https://3-d-animated-ml.vercel.app/">
+    <img src="https://raw.githubusercontent.com/codeash007/-FormaPulse/main/docs/assets/formapulse-start-screen.webp" width="92%" alt="FormaPulse interactive 3D laboratory live demo thumbnail" />
+  </a>
+</p>
+
+<p align="center"><sub>Click the screenshot to open the live FormaPulse demo.</sub></p>
+
+FormaPulse is a browser-based 3D laboratory built around particle scenes, hand tracking and gesture-driven exploration. It demonstrates **Three.js/WebGL, MediaPipe Hand Landmarker, Web Workers and the Web Audio API** in a portfolio-ready interactive project.
+
+<p align="center">
+  <a href="https://3-d-animated-ml.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/-Open%20Live%20Demo-1F222E?style=for-the-badge&logo=globe&logoColor=white" alt="Open FormaPulse live demo" /></a>
+  <a href="https://github.com/codeash007/-FormaPulse"><img src="https://custom-icon-badges.demolab.com/badge/-View%20Repository-1F222E?style=for-the-badge&logo=repo&logoColor=white" alt="View FormaPulse repository" /></a>
+</p>
+
+## 📘 Open Tabs — Selected Projects
 
 <a href="https://github.com/codeash007/Chat-Bot"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Chat-Bot&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="Chat Bot" /></a>
 <a href="https://github.com/codeash007/Ai_powered-fitness"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=codeash007&repo=Ai_powered-fitness&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" width="49%" alt="AI Powered Fitness" /></a>
