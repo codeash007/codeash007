@@ -57,37 +57,34 @@
     <td width="33%" valign="top">
       <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse.png" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
       <p align="center"><a href="https://github.com/codeash007/-FormaPulse"><img src="./assets/formapulse-title.svg" width="100%" alt="FormaPulse 3D-style project title" /></a></p>
-      <sub>3D + hand-tracking lab.</sub><br>
-      <a href="https://github.com/codeash007/-FormaPulse"><img src="https://img.shields.io/badge/Three.js-3D-111827?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js 3D badge" /></a>
-      <a href="https://github.com/codeash007/-FormaPulse"><img src="https://img.shields.io/badge/MediaPipe-Vision-0ea5e9?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe vision badge" /></a><br>
-      <a href="https://3-d-animated-ml.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FormaPulse live demo" /></a>
+      <a href="https://3-d-animated-ml.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FormaPulse live demo" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/CampusConnect"><img src="./assets/project-campusconnect.png" width="100%" alt="CampusConnect clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/CampusConnect">CampusConnect</a></h4>
-      <sub>Campus community MVP.<br><b>TypeScript · Full-stack</b></sub>
+      <a href="https://github.com/codeash007/CampusConnect"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open CampusConnect repository" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/project-neurolingua.png" width="100%" alt="NeuroLingua AI clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/neurolingua-ai">NeuroLingua AI</a></h4>
-      <sub>Transparent language workspace.<br><b>JavaScript · AI/ML</b></sub>
+      <a href="https://github.com/codeash007/neurolingua-ai"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open NeuroLingua AI repository" /></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/project-vibenest.png" width="100%" alt="VibeNest social platform clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/vibenest-social-platform">VibeNest Social Platform</a></h4>
-      <sub>Social platform experience.<br><b>JavaScript · Web</b></sub>
+      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open VibeNest repository" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/project-ai-disease.png" width="100%" alt="AI disease prediction project clickable thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System">AI Disease Prediction System</a></h4>
-      <sub>Data-driven prediction project.<br><b>Jupyter · AI/ML</b></sub>
+      <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open AI disease prediction repository" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="./assets/project-java-dsa.png" width="100%" alt="Java and DSA journey clickable project thumbnail" /></a>
       <h4><a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-">Java &amp; DSA Journey</a></h4>
-      <sub>Problem-solving practice.<br><b>Java · DSA</b></sub>
+      <a href="https://github.com/codeash007/90-Days-Code-Journey-with-Java-Dsa-"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open Java and DSA repository" /></a>
     </td>
   </tr>
 </table>
