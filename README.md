@@ -20,8 +20,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark-v2.svg">
-  <img alt="Animated Ashish Dubey activity signal with learning, project and technology panels." src="./assets/adhd-signal-light-v2.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="Animated Ashish Dubey activity signal with learning, project and technology panels." src="./assets/adhd-signal-light.svg" width="100%" />
 </picture>
 </p>
 
