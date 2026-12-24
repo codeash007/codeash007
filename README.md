@@ -45,6 +45,8 @@
 
 #### Projects
 
+> AR and VR motion graphics integrate animation into immersive environments, enhancing user interaction and realism. By combining motion with augmented or virtual spaces, designers can guide attention, tell stories, and create experiences that feel dynamic.
+
 <p align="center">
   <img src="./assets/projects-shuffle.svg" width="88%" alt="Animated latest builds shuffle banner" />
 </p>
@@ -60,6 +62,7 @@
       <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse-water.svg" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
       <p align="center"><a href="https://github.com/codeash007/-FormaPulse"><img src="./assets/formapulse-title.svg" width="100%" alt="FormaPulse 3D-style project title" /></a></p>
       <a href="https://3-d-animated-ml.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FormaPulse live demo" /></a>
+      <p><sub>AR and VR motion graphics integrate animation into immersive environments, enhancing user interaction and realism. By combining motion with augmented or virtual spaces, designers can guide attention, tell stories, and create experiences that feel dynamic.</sub></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/CampusConnect"><img src="./assets/project-campusconnect-water.svg" width="100%" alt="CampusConnect clickable project thumbnail" /></a>
@@ -93,6 +96,8 @@
 </p>
 
 #### Learning next
+
+> AR and VR motion graphics integrate animation into immersive environments, enhancing user interaction and realism. By combining motion with augmented or virtual spaces, designers can guide attention, tell stories, and create experiences that feel dynamic.
 
 <p align="center">
   <img src="./assets/learning-path.svg" width="100%" alt="Animated learning roadmap: Java and DSA, AI and ML, full-stack development, computer vision and n8n automation" />
