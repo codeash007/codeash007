@@ -71,12 +71,12 @@
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/project-neurolingua.png" width="100%" alt="NeuroLingua AI clickable project thumbnail" /></a>
       <p align="center"><a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/neurolingua-title.svg" width="100%" alt="NeuroLingua AI animated 3D-style project title" /></a></p>
-      <a href="https://github.com/codeash007/neurolingua-ai"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open NeuroLingua AI repository" /></a>
+      <a href="https://neurolingua-ai.onrender.com"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=render&logoColor=white" alt="Open NeuroLingua AI live demo" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/project-vibenest.png" width="100%" alt="VibeNest social platform clickable project thumbnail" /></a>
       <p align="center"><a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/vibenest-title.svg" width="100%" alt="VibeNest animated 3D-style project title" /></a></p>
-      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open VibeNest repository" /></a>
+      <a href="https://vibenest-social-platform.onrender.com"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=render&logoColor=white" alt="Open VibeNest live demo" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/project-ai-disease.png" width="100%" alt="AI disease prediction project clickable thumbnail" /></a>
