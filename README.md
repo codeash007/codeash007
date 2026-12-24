@@ -52,34 +52,34 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/codeash007/dns-lens"><img src="./assets/project-dns-lens-reflection.svg" width="100%" alt="DNS Lens lookup workbench project thumbnail with animated reflection" /></a>
+      <a href="https://github.com/codeash007/dns-lens"><img src="./assets/project-dns-lens-reflection-v2.svg" width="100%" alt="DNS Lens lookup workbench project thumbnail with animated reflection" /></a>
       <p align="center"><a href="https://github.com/codeash007/dns-lens"><img src="./assets/dns-lens-title.svg" width="100%" alt="DNS Lens animated 3D-style project title" /></a></p>
       <a href="https://dns-lens-demo.netlify.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=netlify&logoColor=white" alt="Open DNS Lens live demo" /></a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse-reflection.svg" width="100%" alt="FormaPulse clickable project thumbnail with animated reflection" /></a>
+      <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse-reflection-v2.svg" width="100%" alt="FormaPulse clickable project thumbnail with animated reflection" /></a>
       <p align="center"><a href="https://github.com/codeash007/-FormaPulse"><img src="./assets/formapulse-title.svg" width="100%" alt="FormaPulse 3D-style project title" /></a></p>
       <a href="https://3-d-animated-ml.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FormaPulse live demo" /></a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/codeash007/CampusConnect"><img src="./assets/project-campusconnect-reflection.svg" width="100%" alt="CampusConnect clickable project thumbnail with animated reflection" /></a>
+      <a href="https://github.com/codeash007/CampusConnect"><img src="./assets/project-campusconnect-reflection-v2.svg" width="100%" alt="CampusConnect clickable project thumbnail with animated reflection" /></a>
       <p align="center"><a href="https://github.com/codeash007/CampusConnect"><img src="./assets/campusconnect-title.svg" width="100%" alt="CampusConnect animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/CampusConnect"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open CampusConnect repository" /></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/project-neurolingua-reflection.svg" width="100%" alt="NeuroLingua AI clickable project thumbnail with animated reflection" /></a>
+      <a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/project-neurolingua-reflection-v2.svg" width="100%" alt="NeuroLingua AI clickable project thumbnail with animated reflection" /></a>
       <p align="center"><a href="https://github.com/codeash007/neurolingua-ai"><img src="./assets/neurolingua-title.svg" width="100%" alt="NeuroLingua AI animated 3D-style project title" /></a></p>
       <a href="https://neurolingua-ai.onrender.com"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=render&logoColor=white" alt="Open NeuroLingua AI live demo" /></a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/project-vibenest-reflection.svg" width="100%" alt="VibeNest social platform clickable project thumbnail with animated reflection" /></a>
+      <a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/project-vibenest-reflection-v2.svg" width="100%" alt="VibeNest social platform clickable project thumbnail with animated reflection" /></a>
       <p align="center"><a href="https://github.com/codeash007/vibenest-social-platform"><img src="./assets/vibenest-title.svg" width="100%" alt="VibeNest animated 3D-style project title" /></a></p>
       <a href="https://vibenest-social-platform.onrender.com"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=render&logoColor=white" alt="Open VibeNest live demo" /></a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/project-ai-disease-reflection.svg" width="100%" alt="AI disease prediction project clickable thumbnail with animated reflection" /></a>
+      <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/project-ai-disease-reflection-v2.svg" width="100%" alt="AI disease prediction project clickable thumbnail with animated reflection" /></a>
       <p align="center"><a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="./assets/ai-disease-title.svg" width="100%" alt="AI Disease Prediction animated 3D-style project title" /></a></p>
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open AI disease prediction repository" /></a>
     </td>
