@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="92" viewBox="0 0 1600 92" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="92" viewBox="0 0 1400 92" role="img" aria-labelledby="title desc">
   <title id="title">Learning every day, building consistently, growing as an engineer</title>
-  <desc id="desc">Pew-Pew laser animated closing tagline for Ashish Dubey's profile.</desc>
+  <desc id="desc">Slow, medium-large Pew-Pew laser animated closing tagline for Ashish Dubey's profile.</desc>
   <defs>
     <linearGradient id="text" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
     <radialGradient id="sparkGlow"><stop offset="0" stop-color="#fff"/><stop offset=".14" stop-color="#4FF8FF"/><stop offset=".26" stop-color="#FF4FD8" stop-opacity=".5"/><stop offset=".46" stop-color="#FF4FD8" stop-opacity="0"/></radialGradient>
@@ -13,635 +13,635 @@
     </style>
   </defs>
   <g aria-hidden="true">
-    <g class="letter" transform="translate(47.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">L</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.00s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(53.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">L</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(70.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.14s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.14s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.14s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(72.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="0.22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.22s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.22s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(93.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">a</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.28s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.28s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.28s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(92.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">a</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="0.44s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.44s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.44s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(116.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">r</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.42s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.42s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.42s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(112.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">r</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="0.66s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.66s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.66s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(138.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.56s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.56s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.56s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(131.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="0.88s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.88s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="0.88s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(161.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">i</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.70s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.70s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.70s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(151.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">i</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="1.10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.10s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.10s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(184.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.84s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.84s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.84s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(170.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="1.32s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.32s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.32s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(207.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">g</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="0.98s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.98s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="0.98s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(190.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">g</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="1.54s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.54s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.54s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(230.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.12s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.12s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.12s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(210.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="1.76s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.76s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.76s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(252.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.26s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.26s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.26s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(229.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="1.98s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.98s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="1.98s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(275.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">v</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.40s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.40s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.40s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(249.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">v</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="2.20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.20s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.20s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(298.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.54s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.54s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.54s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(268.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="2.42s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.42s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.42s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(321.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">r</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.68s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.68s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.68s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(288.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">r</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="2.64s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.64s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.64s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(344.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">y</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.82s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.82s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.82s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(308.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">y</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="2.86s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.86s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="2.86s" repeatCount="indefinite"/>
+    </g>
+    <g class="letter" transform="translate(327.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="3.08s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.08s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.08s" repeatCount="indefinite"/>
+    </g>
+    <g class="letter" transform="translate(347.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">d</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="3.30s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.30s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.30s" repeatCount="indefinite"/>
     </g>
     <g class="letter" transform="translate(366.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="1.96s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.96s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="1.96s" repeatCount="indefinite"/>
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">a</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="3.52s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.52s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.52s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(389.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">d</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.10s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.10s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(386.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">y</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="3.74s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.74s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.74s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(412.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">a</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.24s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.24s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.24s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(406.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="3.96s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.96s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="3.96s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(435.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">y</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.38s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.38s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.38s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(425.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">·</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="4.18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.18s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.18s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(458.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.52s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.52s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.52s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(445.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="4.40s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.40s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.40s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(480.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">·</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.66s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.66s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.66s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(464.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">B</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="4.62s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.62s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.62s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(503.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.80s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.80s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.80s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(484.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">u</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="4.84s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.84s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="4.84s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(526.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">B</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="2.94s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.94s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="2.94s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(504.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">i</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="5.06s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.06s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.06s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(549.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">u</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.08s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.08s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.08s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(523.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">l</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="5.28s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.28s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.28s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(572.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">i</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.22s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.22s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.22s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(543.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">d</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="5.50s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.50s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.50s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(594.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">l</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.36s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.36s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.36s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(562.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">i</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="5.72s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.72s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.72s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(617.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">d</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.50s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.50s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.50s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(582.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="5.94s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.94s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="5.94s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(640.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">i</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.64s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.64s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.64s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(602.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">g</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="6.16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(663.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.78s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.78s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.78s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(621.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="6.38s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.38s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.38s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(686.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">g</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="3.92s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.92s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="3.92s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(641.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">c</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="6.60s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.60s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.60s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(708.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.06s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.06s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.06s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(660.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">o</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="6.82s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.82s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="6.82s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(731.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">c</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.20s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.20s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.20s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(680.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="7.04s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.04s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.04s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(754.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">o</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.34s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.34s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.34s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(700.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">s</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="7.26s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.26s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.26s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(777.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.48s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.48s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.48s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(719.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">i</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="7.48s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.48s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.48s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(800.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">s</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.62s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.62s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.62s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(739.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">s</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="7.70s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.70s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.70s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(822.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">i</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.76s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.76s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.76s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(758.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">t</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="7.92s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.92s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="7.92s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(845.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">s</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="4.90s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.90s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="4.90s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(778.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="8.14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.14s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.14s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(868.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">t</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.04s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.04s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.04s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(798.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="8.36s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.36s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.36s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(891.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.18s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.18s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.18s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(817.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">t</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="8.58s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.58s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.58s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(914.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.32s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.32s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.32s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(837.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">l</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="8.80s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.80s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="8.80s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(936.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">t</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.46s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.46s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.46s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(856.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">y</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="9.02s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.02s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.02s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(959.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">l</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.60s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.60s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.60s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(876.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="9.24s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.24s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.24s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(982.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">y</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.74s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.74s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.74s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(896.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">·</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="9.46s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.46s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.46s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1005.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="5.88s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.88s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="5.88s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(915.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="9.68s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.68s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.68s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1028.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">·</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.02s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.02s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.02s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(935.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">G</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="9.90s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.90s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="9.90s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1050.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.16s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.16s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.16s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(954.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">r</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="10.12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.12s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.12s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1073.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">G</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.30s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.30s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.30s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(974.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">o</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="10.34s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.34s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.34s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1096.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">r</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.44s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.44s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.44s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(994.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">w</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="10.56s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.56s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.56s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1119.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">o</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.58s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.58s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.58s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1013.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">i</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="10.78s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.78s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="10.78s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1142.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">w</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.72s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.72s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.72s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1033.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="11.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.00s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.00s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1164.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">i</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="6.86s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.86s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="6.86s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1052.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">g</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="11.22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.22s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.22s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1187.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.00s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.00s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.00s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1072.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="11.44s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.44s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.44s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1210.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">g</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.14s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.14s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.14s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1092.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">a</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="11.66s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.66s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.66s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1233.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.28s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.28s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.28s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1111.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">s</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="11.88s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.88s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="11.88s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1256.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">a</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.42s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.42s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.42s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1131.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="12.10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.10s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.10s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1278.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">s</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.56s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.56s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.56s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1150.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">a</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="12.32s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.32s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.32s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1301.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.70s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.70s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.70s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1170.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="12.54s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.54s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.54s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1324.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">a</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.84s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.84s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.84s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1190.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px"> </text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="12.76s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.76s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.76s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1347.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="7.98s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.98s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="7.98s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1209.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="12.98s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.98s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="12.98s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1370.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px"> </text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.12s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.12s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.12s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1229.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="13.20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.20s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.20s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1392.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.26s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.26s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.26s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1248.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">g</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="13.42s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.42s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.42s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1415.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.40s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.40s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.40s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1268.40 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">i</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="13.64s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.64s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.64s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1438.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">g</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.54s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.54s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.54s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1288.00 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">n</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="13.86s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.86s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="13.86s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1461.20 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">i</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.68s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.68s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.68s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1307.60 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="14.08s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="14.08s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="14.08s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1484.00 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">n</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.82s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.82s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.82s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1327.20 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">e</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="14.30s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="14.30s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="14.30s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1506.80 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="8.96s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.96s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="8.96s" repeatCount="indefinite"/>
+    <g class="letter" transform="translate(1346.80 0)">
+      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="1px">r</text>
+      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="7s" begin="14.52s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="14.52s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="7s" begin="14.52s" repeatCount="indefinite"/>
     </g>
-    <g class="letter" transform="translate(1529.60 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">e</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="9.10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="9.10s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="9.10s" repeatCount="indefinite"/>
-    </g>
-    <g class="letter" transform="translate(1552.40 0)">
-      <text x="0" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2px">r</text>
-      <animateTransform attributeName="transform" type="translate" values="-170 0;0 0;-6 0;2 0;0 0;18 0" keyTimes="0;.02;.08;.12;.17;.92" dur="3.2s" begin="9.24s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="9.24s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#fff;#fff;#4FF8FF;#60a5fa;#60a5fa;#60a5fa" keyTimes="0;.02;.08;.24;.80;1" dur="3.2s" begin="9.24s" repeatCount="indefinite"/>
-    </g>
-    <circle class="spark" cx="47.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/>
+    <circle class="spark" cx="53.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="70.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.14s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.14s" repeatCount="indefinite"/>
+    <circle class="spark" cx="72.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="0.22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="0.22s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="93.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.28s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.28s" repeatCount="indefinite"/>
+    <circle class="spark" cx="92.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="0.44s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="0.44s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="116.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.42s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.42s" repeatCount="indefinite"/>
+    <circle class="spark" cx="112.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="0.66s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="0.66s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="138.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.56s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.56s" repeatCount="indefinite"/>
+    <circle class="spark" cx="131.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="0.88s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="0.88s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="161.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.70s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.70s" repeatCount="indefinite"/>
+    <circle class="spark" cx="151.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="1.10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="1.10s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="184.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.84s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.84s" repeatCount="indefinite"/>
+    <circle class="spark" cx="170.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="1.32s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="1.32s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="207.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.98s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="0.98s" repeatCount="indefinite"/>
+    <circle class="spark" cx="190.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="1.54s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="1.54s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="252.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.26s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.26s" repeatCount="indefinite"/>
+    <circle class="spark" cx="229.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="1.98s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="1.98s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="275.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.40s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.40s" repeatCount="indefinite"/>
+    <circle class="spark" cx="249.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="2.20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="2.20s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="298.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.54s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.54s" repeatCount="indefinite"/>
+    <circle class="spark" cx="268.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="2.42s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="2.42s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="321.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.68s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.68s" repeatCount="indefinite"/>
+    <circle class="spark" cx="288.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="2.64s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="2.64s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="344.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.82s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="1.82s" repeatCount="indefinite"/>
+    <circle class="spark" cx="308.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="2.86s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="2.86s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="389.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.10s" repeatCount="indefinite"/>
+    <circle class="spark" cx="347.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="3.30s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="3.30s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="412.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.24s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.24s" repeatCount="indefinite"/>
+    <circle class="spark" cx="366.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="3.52s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="3.52s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="435.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.38s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.38s" repeatCount="indefinite"/>
+    <circle class="spark" cx="386.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="3.74s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="3.74s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="480.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.66s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.66s" repeatCount="indefinite"/>
+    <circle class="spark" cx="425.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="4.18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="4.18s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="526.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.94s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="2.94s" repeatCount="indefinite"/>
+    <circle class="spark" cx="464.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="4.62s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="4.62s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="549.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.08s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.08s" repeatCount="indefinite"/>
+    <circle class="spark" cx="484.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="4.84s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="4.84s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="572.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.22s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.22s" repeatCount="indefinite"/>
+    <circle class="spark" cx="504.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="5.06s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="5.06s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="594.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.36s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.36s" repeatCount="indefinite"/>
+    <circle class="spark" cx="523.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="5.28s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="5.28s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="617.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.50s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.50s" repeatCount="indefinite"/>
+    <circle class="spark" cx="543.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="5.50s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="5.50s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="640.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.64s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.64s" repeatCount="indefinite"/>
+    <circle class="spark" cx="562.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="5.72s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="5.72s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="663.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.78s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.78s" repeatCount="indefinite"/>
+    <circle class="spark" cx="582.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="5.94s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="5.94s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="686.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.92s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="3.92s" repeatCount="indefinite"/>
+    <circle class="spark" cx="602.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="6.16s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="731.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.20s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.20s" repeatCount="indefinite"/>
+    <circle class="spark" cx="641.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="6.60s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="6.60s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="754.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.34s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.34s" repeatCount="indefinite"/>
+    <circle class="spark" cx="660.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="6.82s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="6.82s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="777.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.48s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.48s" repeatCount="indefinite"/>
+    <circle class="spark" cx="680.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="7.04s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="7.04s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="800.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.62s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.62s" repeatCount="indefinite"/>
+    <circle class="spark" cx="700.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="7.26s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="7.26s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="822.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.76s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.76s" repeatCount="indefinite"/>
+    <circle class="spark" cx="719.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="7.48s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="7.48s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="845.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.90s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="4.90s" repeatCount="indefinite"/>
+    <circle class="spark" cx="739.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="7.70s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="7.70s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="868.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.04s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.04s" repeatCount="indefinite"/>
+    <circle class="spark" cx="758.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="7.92s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="7.92s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="891.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.18s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.18s" repeatCount="indefinite"/>
+    <circle class="spark" cx="778.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="8.14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="8.14s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="914.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.32s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.32s" repeatCount="indefinite"/>
+    <circle class="spark" cx="798.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="8.36s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="8.36s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="936.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.46s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.46s" repeatCount="indefinite"/>
+    <circle class="spark" cx="817.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="8.58s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="8.58s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="959.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.60s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.60s" repeatCount="indefinite"/>
+    <circle class="spark" cx="837.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="8.80s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="8.80s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="982.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.74s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="5.74s" repeatCount="indefinite"/>
+    <circle class="spark" cx="856.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="9.02s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="9.02s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1028.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.02s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.02s" repeatCount="indefinite"/>
+    <circle class="spark" cx="896.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="9.46s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="9.46s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1073.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.30s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.30s" repeatCount="indefinite"/>
+    <circle class="spark" cx="935.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="9.90s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="9.90s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1096.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.44s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.44s" repeatCount="indefinite"/>
+    <circle class="spark" cx="954.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="10.12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="10.12s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1119.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.58s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.58s" repeatCount="indefinite"/>
+    <circle class="spark" cx="974.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="10.34s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="10.34s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1142.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.72s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.72s" repeatCount="indefinite"/>
+    <circle class="spark" cx="994.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="10.56s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="10.56s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1164.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.86s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="6.86s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1013.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="10.78s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="10.78s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1187.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.00s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.00s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1033.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="11.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="11.00s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1210.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.14s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.14s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1052.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="11.22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="11.22s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1256.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.42s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.42s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1092.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="11.66s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="11.66s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1278.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.56s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.56s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1111.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="11.88s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="11.88s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1324.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.84s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.84s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1150.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="12.32s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="12.32s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1347.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.98s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="7.98s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1170.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="12.54s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="12.54s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1392.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.26s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.26s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1209.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="12.98s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="12.98s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1415.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.40s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.40s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1229.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="13.20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="13.20s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1438.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.54s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.54s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1248.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="13.42s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="13.42s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1461.20" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.68s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.68s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1268.40" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="13.64s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="13.64s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1484.00" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.82s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.82s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1288.00" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="13.86s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="13.86s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1506.80" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.96s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="8.96s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1307.60" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="14.08s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="14.08s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1529.60" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="9.10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="9.10s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1327.20" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="14.30s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="14.30s" repeatCount="indefinite"/>
     </circle>
-    <circle class="spark" cx="1552.40" cy="45" r="2">
-      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="3.2s" begin="9.24s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="3.2s" begin="9.24s" repeatCount="indefinite"/>
+    <circle class="spark" cx="1346.80" cy="45" r="2">
+      <animate attributeName="r" values="0;2;9;9" keyTimes="0;.08;.20;1" dur="7s" begin="14.52s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.08;.20;1" dur="7s" begin="14.52s" repeatCount="indefinite"/>
     </circle>
   </g>
 </svg>
