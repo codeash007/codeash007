@@ -11,11 +11,15 @@ period_pattern = re.compile(r"(>)(?:AM|PM)(</text>)")
 for filename in ("assets/adhd-hero-dark.svg", "assets/adhd-hero-light.svg"):
     path = Path(filename)
     text = path.read_text()
-    updated, count = clock_pattern.subn(rf"\g<1>{time_label}\g<3>", text, count=1)
-    if count != 1:
+    clock_matches = list(clock_pattern.finditer(text))
+    if not clock_matches:
         raise SystemExit(f"Hero clock not found in {filename}")
-    updated, count = period_pattern.subn(rf"\g<1>{period}\g<2>", updated, count=1)
-    if count != 1:
+    clock_match = clock_matches[-1]
+    updated = text[:clock_match.start()] + f">{time_label}</text>" + text[clock_match.end():]
+    period_matches = list(period_pattern.finditer(updated))
+    if not period_matches:
         raise SystemExit(f"Hero AM/PM marker not found in {filename}")
+    period_match = period_matches[-1]
+    updated = updated[:period_match.start()] + f">{period}</text>" + updated[period_match.end():]
     path.write_text(updated)
 print(f"{time_label} {period} IST")
