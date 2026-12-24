@@ -18,8 +18,14 @@
     <rect width="1200" height="675" rx="24" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="4"/>
   </g>
   <style>
-    .glass-sweep { animation: sweep 8s ease-in-out infinite; } 16% { opacity: 1; } 29% { transform: translateY(18px) scale(1); opacity: 1; } 37%, 100% { transform: translateY(18px) scale(.92); opacity: 0; } } 35% { opacity: .8; } 58%, 100% { transform: scale(5.2); opacity: 0; } }
-    @keyframes sweep { 0%, 35% { transform: translateX(-360px) skewX(-18deg); opacity: 0; } 48% { opacity: .55; } 72%, 100% { transform: translateX(1500px) skewX(-18deg); opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .glass-sweep { animation: none; opacity: .35; } }
+    .glass-sweep { animation: sweep 8s ease-in-out infinite; }
+    @keyframes sweep {
+      0%, 35% { transform: translateX(-360px) skewX(-18deg); opacity: 0; }
+      48% { opacity: .55; }
+      72%, 100% { transform: translateX(1500px) skewX(-18deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glass-sweep { animation: none; opacity: .35; }
+    }
   </style>
 </svg>
