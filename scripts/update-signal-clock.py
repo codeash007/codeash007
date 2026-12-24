@@ -11,10 +11,13 @@ period_pattern = re.compile(r"(>)(?:AM|PM)(</text>)")
 for filename in ("assets/adhd-hero-dark.svg", "assets/adhd-hero-light.svg"):
     path = Path(filename)
     text = path.read_text()
-    clock_matches = list(clock_pattern.finditer(text))
-    if not clock_matches:
+    anchor = text.find("one more commit")
+    if anchor < 0:
+        raise SystemExit(f"Hero clock card anchor not found in {filename}")
+    matches = list(clock_pattern.finditer(text[:anchor]))
+    if not matches:
         raise SystemExit(f"Hero clock not found in {filename}")
-    clock_match = clock_matches[-1]
+    clock_match = matches[-1]
     updated = text[:clock_match.start()] + f">{time_label}</text>" + text[clock_match.end():]
     period_matches = list(period_pattern.finditer(updated))
     if not period_matches:
