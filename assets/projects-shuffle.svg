@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
   <title id="title">Ashish Dubey latest project builds</title>
-  <desc id="desc">Animated project shuffle banner with cards sliding upward.</desc>
+  <desc id="desc">Animated project shuffle banner with DNS Lens, FormaPulse and CampusConnect cards sliding upward.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset=".52" stop-color="#312e81"/><stop offset="1" stop-color="#701a75"/></linearGradient>
     <linearGradient id="bar" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
@@ -14,7 +14,7 @@
   <circle cx="160" cy="155" r="58" fill="#22d3ee" opacity=".15" filter="url(#blur)"/>
   <rect x="42" y="38" width="5" height="94" rx="3" fill="url(#bar)"/>
   <text x="70" y="66" class="heading">LATEST BUILDS</text><text x="70" y="91" class="sub">Swipe through the work · click any thumbnail below</text>
-  <g class="c1"><rect x="650" y="43" width="150" height="78" rx="14" fill="#0f766e" stroke="#5eead4"/><text x="725" y="77" text-anchor="middle" class="card">FormaPulse</text><text x="725" y="98" text-anchor="middle" class="meta">3D + Vision</text></g>
-  <g class="c2"><rect x="825" y="43" width="150" height="78" rx="14" fill="#6d28d9" stroke="#c4b5fd"/><text x="900" y="77" text-anchor="middle" class="card">CampusConnect</text><text x="900" y="98" text-anchor="middle" class="meta">Community MVP</text></g>
-  <g class="c3"><rect x="1000" y="43" width="150" height="78" rx="14" fill="#be185d" stroke="#f9a8d4"/><text x="1075" y="77" text-anchor="middle" class="card">NeuroLingua</text><text x="1075" y="98" text-anchor="middle" class="meta">AI Workspace</text></g>
+  <g class="c1"><rect x="650" y="43" width="150" height="78" rx="14" fill="#581c87" stroke="#c084fc"/><text x="725" y="77" text-anchor="middle" class="card">DNS Lens</text><text x="725" y="98" text-anchor="middle" class="meta">DNS + Flask</text></g>
+  <g class="c2"><rect x="825" y="43" width="150" height="78" rx="14" fill="#0f766e" stroke="#5eead4"/><text x="900" y="77" text-anchor="middle" class="card">FormaPulse</text><text x="900" y="98" text-anchor="middle" class="meta">3D + Vision</text></g>
+  <g class="c3"><rect x="1000" y="43" width="150" height="78" rx="14" fill="#6d28d9" stroke="#c4b5fd"/><text x="1075" y="77" text-anchor="middle" class="card">CampusConnect</text><text x="1075" y="98" text-anchor="middle" class="meta">Community MVP</text></g>
 </svg>
