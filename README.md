@@ -54,7 +54,7 @@
     <td width="33%" valign="top">
       <a href="https://github.com/codeash007/dns-lens"><img src="./assets/project-dns-lens.png" width="100%" alt="DNS Lens lookup workbench project thumbnail" /></a>
       <p align="center"><a href="https://github.com/codeash007/dns-lens"><img src="./assets/dns-lens-title.svg" width="100%" alt="DNS Lens animated 3D-style project title" /></a></p>
-      <a href="https://github.com/codeash007/dns-lens"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open DNS Lens repository" /></a>
+      <a href="https://dns-lens-demo.netlify.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=netlify&logoColor=white" alt="Open DNS Lens live demo" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://3-d-animated-ml.vercel.app/"><img src="./assets/project-formapulse.png" width="100%" alt="FormaPulse clickable project thumbnail" /></a>
