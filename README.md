@@ -12,6 +12,8 @@
   <a href="https://www.linkedin.com/in/ashishdubey007/"><img src="./assets/linkedin-3d.svg" width="32" height="32" alt="LinkedIn 3D logo" /></a>
 </p>
 
+<p align="center"><a href="https://univertour.com/"><img src="./assets/univertour-banner.svg" width="100%" alt="Animated UniVertour five-galaxy universe website banner" /></a></p>
+
 <p align="center">
   <img src="./assets/focus-panel.svg" width="100%" alt="Animated focus panel: Ashish Dubey builds practical applications, studies AI and ML, practices Java and DSA, and prepares for software-engineering placements." />
 </p>
