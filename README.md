@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Ashish Dubey (codeash007): MCA AI and ML student building practical web projects, Java DSA practice and AI automation. Animated focus dashboard with FormaPulse project status." src="./assets/adhd-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg?v=20261224">
+  <img alt="Ashish Dubey (codeash007): MCA AI and ML student building practical web projects, Java DSA practice and AI automation. Animated focus dashboard with FormaPulse project status." src="./assets/adhd-hero-light.svg?v=20261224" width="100%">
 </picture>
 </p>
 
