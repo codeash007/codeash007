@@ -104,7 +104,7 @@
 
 <img src="./assets/contribution-frame.svg" width="100%" alt="Animated realistic contribution flow frame" />
 
-<img src="https://raw.githubusercontent.com/codeash007/codeash007/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
+<a href="https://github.com/czl9707/gh-space-shooter"><img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" width="100%" alt="GitHub contribution Space Shooter animation" /></a>
 
 </div>
 
