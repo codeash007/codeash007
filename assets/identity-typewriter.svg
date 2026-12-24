@@ -30,7 +30,7 @@
       }
     </style>
   </defs>
-  <text class="word" x="38" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" letter-spacing=".2px">Ashish Dubey (codeash007) · MCA (AI &amp; ML) · Java + DSA · Web Development · AI Automation</text>
+  <text class="word" x="38" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" letter-spacing=".2px">Ashish Dubey (codeash007) · MCA (AI &amp; ML) · Java + DSA · Web Development · AI Automation</text>
   <g class="motion" aria-hidden="true">
     <circle class="moon" cx="-34" cy="45" r="34" fill="url(#moonGlow)">
       <animate attributeName="cx" values="-34;800;1634" keyTimes="0;.5;1" dur="5s" repeatCount="indefinite"/>
