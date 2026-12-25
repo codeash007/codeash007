@@ -86,6 +86,13 @@
       <a href="https://github.com/codeash007/AI-Based-Disease-Prediction-System"><img src="https://img.shields.io/badge/VIEW%20PROJECT-OPEN%20REPO-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="Open AI disease prediction repository" /></a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/codeash007/Clarify-SQL"><img src="./assets/clarify-sql-overview.png" width="100%" alt="ClarifySQL text-to-SQL clarification engine project preview" /></a>
+      <p align="center"><a href="https://github.com/codeash007/Clarify-SQL"><strong>ClarifySQL</strong></a></p>
+      <a href="https://clarify-sql.onrender.com/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=render&logoColor=white" alt="Open ClarifySQL live demo" /></a>
+    </td>
+  </tr>
 </table>
 
 #### Tools I use
