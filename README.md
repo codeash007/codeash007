@@ -88,8 +88,8 @@
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/codeash007/Clarify-SQL"><img src="./assets/clarify-sql-overview.png" width="100%" alt="ClarifySQL text-to-SQL clarification engine project preview" /></a>
-      <p align="center"><a href="https://github.com/codeash007/Clarify-SQL"><strong>ClarifySQL</strong></a></p>
+      <a href="https://github.com/codeash007/Clarify-SQL"><img src="./assets/project-clarify-sql-reflection-v2.svg" width="100%" alt="ClarifySQL text-to-SQL clarification engine thumbnail with animated reflection" /></a>
+      <p align="center"><a href="https://github.com/codeash007/Clarify-SQL"><img src="./assets/clarify-sql-title.svg" width="100%" alt="ClarifySQL animated 3D-style project title" /></a></p>
       <a href="https://clarify-sql.onrender.com/"><img src="https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-dc2626?style=for-the-badge&logo=render&logoColor=white" alt="Open ClarifySQL live demo" /></a>
     </td>
   </tr>
