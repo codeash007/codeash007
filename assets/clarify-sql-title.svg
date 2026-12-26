@@ -5,7 +5,7 @@
     <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0abfc"/><stop offset=".42" stop-color="#c084fc"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6b21a8"/><stop offset="1" stop-color="#111827"/></linearGradient>
     <filter id="soft"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <style>@keyframes shine{{0%,55%{{opacity:.15;transform:translateX(-80px)}}75%,100%{{opacity:.7;transform:translateX(520px)}}}}.shine{{animation:shine 4s ease-in-out infinite}}@media(prefers-reduced-motion:reduce){{.shine{{animation:none;opacity:.35}}}}</style>
+    <style>@keyframes shine{0%,55%{opacity:.15;transform:translateX(-80px)}75%,100%{opacity:.7;transform:translateX(520px)}}.shine{animation:shine 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.shine{animation:none;opacity:.35}}</style>
   </defs>
   <rect x="12" y="13" width="496" height="46" rx="12" fill="#0f172a" opacity=".65" filter="url(#soft)"/>
   <text x="260" y="55" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="39" font-weight="900" letter-spacing="1.2" fill="url(#edge)">CLARIFYSQL</text>
