@@ -134,7 +134,7 @@
 <rect x="0" y="3" width="150" height="56" rx="12" fill="#000000" opacity="0.25"/>
 <rect width="150" height="56" rx="12" fill="#15171d" fill-opacity="0.94" stroke="#2c3039"/>
 <path d="M12 0.5H138" stroke="#ffffff" stroke-opacity="0.06"/>
-<text x="14" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#ecebe6">01:20</text>
+<text x="14" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#ecebe6">07:58</text>
 <text x="84" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8f95a3">PM</text>
 <text x="14" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="11" fill="#8f95a3">one more commit</text></g></g></g><g transform="translate(210 504) scale(0.9)"><g class="dr" style="animation-duration:10.1s;animation-delay:-7.9s"><g class="pop" style="animation-delay:1.58s"><rect x="0" y="3" width="200" height="36" rx="18" fill="#000000" opacity="0.25"/>
 <rect width="200" height="36" rx="18" fill="#1c1f26" fill-opacity="0.94" stroke="#2c3039"/><text x="100" y="23" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, Helvetica, Arial, sans-serif" font-size="12" fill="#ecebe6">keys? <tspan fill="#8f95a3">·</tspan> phone? <tspan fill="#8f95a3">·</tspan> wallet?</text></g></g></g></g>
